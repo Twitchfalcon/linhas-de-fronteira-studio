@@ -20,6 +20,69 @@
   },
   "episodes": [
     {
+      "id": "segunda_guerra_mundial",
+      "title": "Segunda Guerra Mundial — O Conflito que Moldou o Mundo Atual",
+      "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox",
+      "duration": 92.51,
+      "hasSubtitles": true,
+      "narrationText": "Em primeiro de setembro de 1939, tanques e aviões alemães invadiram a Polônia, iniciando a Segunda Guerra Mundial. Dois dias depois, Reino Unido e França declararam guerra à Alemanha. Em poucos meses, o que parecia uma invasão europeia escalou para um conflito global entre as Potências do Eixo — Alemanha, Itália e Japão — contra os Aliados. Em 1940, a guerra-relâmpago alemã derrubou Dinamarca, Noruega, Holanda, Bélgica e França em semanas, deixando o Reino Unido resistindo sozinho nos céus de Londres. Em 1941, a Alemanha rompeu o pacto com a União Soviética e invadiu o leste europeu na Operação Barbarossa, enquanto o ataque japonês a Pearl Harbor puxou os Estados Unidos para a guerra. A virada começou em 1943 com a derrota alemã em Stalingrado e se consolidou em junho de 1944, quando os Aliados desembarcaram na Normandia no Dia D, cercando Berlim por dois lados. Foi o conflito mais destrutivo da humanidade, deixando cerca de setenta milhões de mortos e expondo ao mundo o horror do Holocausto. Em maio de 1945 a Alemanha se rendeu, e em agosto, após as bombas atômicas em Hiroshima e Nagasaki, o Japão capitulou. Assim terminou a Segunda Guerra Mundial — encerrando a era dos impérios europeus, fundando a ONU e inaugurando a Guerra Fria que moldou o mundo em que vivemos hoje.",
+      "yearRange": "1939–1945",
+      "projectFile": "projects/segunda_guerra_mundial.json",
+      "projectUrl": "/studio/projects/segunda_guerra_mundial.json",
+      "editorUrl": "/studio/index.html?project=projects/segunda_guerra_mundial.json",
+      "mp4": {
+        "name": "segunda_guerra_mundial_9x16.mp4",
+        "url": "/output/segunda_guerra_mundial_9x16.mp4",
+        "sizeBytes": 48687161,
+        "sizeLabel": "46.43 MB",
+        "mtime": 1796354357
+      },
+      "thumb16x9": {
+        "name": "segunda_guerra_mundial_thumb_16x9.png",
+        "url": "/output/segunda_guerra_mundial_thumb_16x9.png",
+        "sizeBytes": 1523335,
+        "sizeLabel": "1.45 MB",
+        "mtime": 1796354294
+      },
+      "thumb9x16": {
+        "name": "segunda_guerra_mundial_thumb_9x16.png",
+        "url": "/output/segunda_guerra_mundial_thumb_9x16.png",
+        "sizeBytes": 3186978,
+        "sizeLabel": "3.04 MB",
+        "mtime": 1796354297
+      },
+      "qaSheet": {
+        "name": "qa_segunda_guerra_mundial.png",
+        "url": "/output/qa_segunda_guerra_mundial.png",
+        "sizeBytes": 1905710,
+        "sizeLabel": "1.82 MB",
+        "mtime": 1796354265
+      },
+      "portrait": {
+        "name": "churchill_cutout.png",
+        "url": "/studio/assets/churchill_cutout.png",
+        "sizeBytes": 1548346,
+        "sizeLabel": "1.48 MB",
+        "mtime": 1796352563
+      },
+      "audioMix": {
+        "name": "ww2_mix.mp3",
+        "url": "/studio/assets/audio/ww2_mix.mp3",
+        "sizeBytes": 2221676,
+        "sizeLabel": "2.12 MB",
+        "mtime": 1796352995
+      },
+      "descriptionFile": {
+        "name": "segunda_guerra_mundial_youtube_descricao.txt",
+        "url": "/output/segunda_guerra_mundial_youtube_descricao.txt",
+        "sizeBytes": 2096,
+        "sizeLabel": "2 KB",
+        "mtime": 1796352507
+      },
+      "descriptionText": "TÍTULOS SUGERIDOS:\n1. A Segunda Guerra Mundial Explicada em Mapas (1939–1945)\n2. Da Invasão da Polônia ao Dia D: Como a Segunda Guerra Moldou o Mundo Atual\n3. Segunda Guerra Mundial: Blitzkrieg, Barbarossa, Stalingrado e o Fim do Eixo\n\n====================================================================\nDESCRIÇÃO BASE:\n====================================================================\n\nEm 1º de setembro de 1939, tanques e aviões alemães cruzaram a fronteira da Polônia e deram início ao conflito mais destrutivo da história humana. Em menos de dois minutos, acompanhe em mapas reais como a Segunda Guerra Mundial avançou pela Europa, virou em Stalingrado e na Normandia e redesenhou o planeta em 1945.\n\nEm poucos meses, a invasão europeia escalou para uma guerra global colocando as Potências do Eixo (Alemanha, Itália e Japão) contra os Aliados (Reino Unido, União Soviética, Estados Unidos, França e nações aliadas).\n\nNeste episódio do Linhas de Fronteira, você acompanha passo a passo no mapa:\n• A invasão da Polônia em 1º de setembro de 1939 e a declaração de guerra de Reino Unido e França;\n• A Blitzkrieg de 1940, que derrubou Dinamarca, Noruega, Holanda, Bélgica e França em semanas enquanto Londres resistia sozinha;\n• A virada de 1941 com a Operação Barbarossa contra a União Soviética e o ataque a Pearl Harbor, que levou os Estados Unidos ao conflito;\n• O ponto de inflexão em Stalingrado (1943) e o desembarque aliado na Normandia no Dia D (6 de junho de 1944), cercando Berlim por dois lados;\n• O custo humano sem precedentes — cerca de 70 milhões de mortos e o horror do Holocausto — e a rendição final da Alemanha e do Japão em 1945, dando origem à ONU e à Guerra Fria.\n\nSe você gosta de entender guerras, impérios e geopolítica através de mapas claros e diretos, inscreva-se no Linhas de Fronteira e comente qual conflito histórico você quer ver no próximo episódio!\n\n#SegundaGuerraMundial #HistoriaEmMapas #Geopolitica #LinhasDeFronteira #HistoriaMilitar #DiaD #Stalingrado #MapasHistoricos #1939 #Historia\n",
+      "socialPack": null
+    },
+    {
       "id": "primeira_guerra_mundial",
       "title": "Primeira Guerra Mundial — O Fim de Quatro Impérios",
       "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox",
@@ -108,11 +171,11 @@
       "thumb16x9": null,
       "thumb9x16": null,
       "qaSheet": {
-        "name": "qa_primeira_guerra_mundial.png",
-        "url": "/output/qa_primeira_guerra_mundial.png",
-        "sizeBytes": 1609448,
-        "sizeLabel": "1.53 MB",
-        "mtime": 1796339579
+        "name": "qa_segunda_guerra_mundial.png",
+        "url": "/output/qa_segunda_guerra_mundial.png",
+        "sizeBytes": 1905710,
+        "sizeLabel": "1.82 MB",
+        "mtime": 1796354265
       },
       "portrait": {
         "name": "gustavus_portrait_cutout.png",
@@ -186,6 +249,13 @@
   ],
   "assets": {
     "portraits": [
+      {
+        "name": "churchill_cutout.png",
+        "url": "/studio/assets/churchill_cutout.png",
+        "sizeBytes": 1548346,
+        "sizeLabel": "1.48 MB",
+        "mtime": 1796352563
+      },
       {
         "name": "franz_ferdinand_cutout.png",
         "url": "/studio/assets/franz_ferdinand_cutout.png",

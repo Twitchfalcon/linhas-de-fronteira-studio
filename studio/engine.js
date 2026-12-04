@@ -873,11 +873,20 @@
   const mixAudio = document.getElementById("mixAudio");
 
   function getFocusRings() {
-    if (window.VOX_MAP_DATA && window.VOX_MAP_DATA.focusRings && window.VOX_MAP_DATA.focusRings.length > 0) {
-      return window.VOX_MAP_DATA.focusRings;
+    const mapData = window.VOX_MAP_DATA;
+    if (PROJECT && PROJECT.map && PROJECT.map.focusCountry && mapData && mapData.countries) {
+      const target = String(PROJECT.map.focusCountry).toLowerCase();
+      for (const c of mapData.countries) {
+        if ((c.name || "").toLowerCase() === target || (c.iso || "").toLowerCase() === target) {
+          if (c.rings && c.rings.length > 0) return c.rings;
+        }
+      }
     }
-    if (window.VOX_MAP_DATA && window.VOX_MAP_DATA.mongolia && window.VOX_MAP_DATA.mongolia.length > 0) {
-      return window.VOX_MAP_DATA.mongolia;
+    if (mapData && mapData.focusRings && mapData.focusRings.length > 0) {
+      return mapData.focusRings;
+    }
+    if (mapData && mapData.mongolia && mapData.mongolia.length > 0) {
+      return mapData.mongolia;
     }
     return [PROJECT.map.homelandPolygon];
   }
