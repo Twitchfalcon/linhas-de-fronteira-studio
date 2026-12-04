@@ -1,0 +1,236 @@
+{
+  "channel": {
+    "name": "Linhas de Fronteira",
+    "tagline": "GUERRAS, IMPÉRIOS & GEOPOLÍTICA EM MAPAS",
+    "avatar": {
+      "name": "youtube_avatar_800x800.png",
+      "url": "/output/channel_branding/youtube_avatar_800x800.png",
+      "sizeBytes": 884965,
+      "sizeLabel": "864 KB",
+      "mtime": 1796339962
+    },
+    "banner": {
+      "name": "youtube_banner_2048x1152.png",
+      "url": "/output/channel_branding/youtube_banner_2048x1152.png",
+      "sizeBytes": 3366220,
+      "sizeLabel": "3.21 MB",
+      "mtime": 1796341653
+    },
+    "description": "Bem-vindo ao Linhas de Fronteira — onde a história das guerras, dos impérios e da geopolítica ganha vida através de mapas.\n\nCada fronteira no mapa-múndi guarda uma história de estratégia, poder e viradas decisivas. Aqui, transformamos os maiores conflitos da humanidade em mini-documentários visuais claros e pesquisados, unindo mapas reais, rotas militares animadas, retratos e documentos de época para explicar o que aconteceu, por que aconteceu e como isso moldou o mundo de hoje.\n\nDe Gêngis Khan à Guerra dos Trinta Anos, da Primeira Guerra Mundial às batalhas que redesenharam continentes, você acompanha cada campanha passo a passo, com rigor histórico e clareza visual.\n\nO que você encontra aqui:\n• Grandes guerras e batalhas explicadas em mapas reais;\n• Ascensão e queda de impérios;\n• Tratados, alianças e geopolítica histórica.\n\nInscreva-se no Linhas de Fronteira e descubra como cada linha no mapa foi traçada.\n"
+  },
+  "episodes": [
+    {
+      "id": "primeira_guerra_mundial",
+      "title": "Primeira Guerra Mundial — O Fim de Quatro Impérios",
+      "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox",
+      "duration": 81.62,
+      "hasSubtitles": true,
+      "narrationText": "Em junho de 1914, a Europa era um barril de pólvora dividido em alianças rivais. Em Sarajevo, o assassinato do arquiduque Francisco Ferdinando, herdeiro do Império Austro-Húngaro, acendeu o estopim da Primeira Guerra Mundial. Em poucas semanas, tratados de defesa puxaram quase todo o continente para o conflito. De um lado, Alemanha e Áustria-Hungria; do outro, França, Reino Unido e Rússia. Uma crise local virou uma guerra mundial. A Alemanha invadiu a Bélgica para atacar a França, mas o avanço travou no rio Marne, criando centenas de quilômetros de trincheiras lamacentas no oeste. No leste, exércitos gigantescos se enfrentaram contra a Rússia, enquanto o bloqueio naval apertava o Mar do Norte. Em 1917, a Revolução Russa tirou a Rússia da guerra, mas a entrada dos Estados Unidos ao lado dos Aliados desequilibrou a balança de vez. Com metralhadoras, tanques, aviões e gás químico, foi a primeira guerra industrial da história — deixando cerca de vinte milhões de mortos entre soldados e civis. Em novembro de 1918, o armistício encerrou os combates. Quatro grandes impérios caíram e o Tratado de Versalhes redesenhou o mundo.",
+      "yearRange": "1914–1918",
+      "projectFile": "projects/primeira_guerra_mundial.json",
+      "projectUrl": "/studio/projects/primeira_guerra_mundial.json",
+      "editorUrl": "/studio/index.html?project=projects/primeira_guerra_mundial.json",
+      "mp4": {
+        "name": "primeira_guerra_mundial_9x16.mp4",
+        "url": "/output/primeira_guerra_mundial_9x16.mp4",
+        "sizeBytes": 49122009,
+        "sizeLabel": "46.85 MB",
+        "mtime": 1796345406
+      },
+      "thumb16x9": {
+        "name": "primeira_guerra_mundial_thumb_16x9.png",
+        "url": "/output/primeira_guerra_mundial_thumb_16x9.png",
+        "sizeBytes": 1527527,
+        "sizeLabel": "1.46 MB",
+        "mtime": 1796340079
+      },
+      "thumb9x16": {
+        "name": "primeira_guerra_mundial_thumb_9x16.png",
+        "url": "/output/primeira_guerra_mundial_thumb_9x16.png",
+        "sizeBytes": 3159633,
+        "sizeLabel": "3.01 MB",
+        "mtime": 1796339919
+      },
+      "qaSheet": {
+        "name": "qa_primeira_guerra_mundial.png",
+        "url": "/output/qa_primeira_guerra_mundial.png",
+        "sizeBytes": 1609448,
+        "sizeLabel": "1.53 MB",
+        "mtime": 1796339579
+      },
+      "portrait": {
+        "name": "franz_ferdinand_cutout.png",
+        "url": "/studio/assets/franz_ferdinand_cutout.png",
+        "sizeBytes": 1660543,
+        "sizeLabel": "1.58 MB",
+        "mtime": 1796338075
+      },
+      "audioMix": {
+        "name": "ww1_mix.mp3",
+        "url": "/studio/assets/audio/ww1_mix.mp3",
+        "sizeBytes": 1960172,
+        "sizeLabel": "1.87 MB",
+        "mtime": 1796338182
+      },
+      "descriptionFile": {
+        "name": "primeira_guerra_mundial_youtube_descricao.txt",
+        "url": "/output/primeira_guerra_mundial_youtube_descricao.txt",
+        "sizeBytes": 2333,
+        "sizeLabel": "2 KB",
+        "mtime": 1796343996
+      },
+      "descriptionText": "TÍTULOS SUGERIDOS:\n1. Como a Primeira Guerra Mundial Começou e Redesenhou o Mapa da Europa (1914–1918)\n2. A Primeira Guerra Mundial Explicada em Mapas | O Fim de Quatro Impérios\n3. 1914: Como Um Único Atentado Incendiou Toda a Europa (Primeira Guerra Mundial)\n\n====================================================================\nDESCRIÇÃO PRONTA PARA COPIAR E COLAR NO YOUTUBE (~1.890 caracteres):\n====================================================================\n\nEm junho de 1914, um único atentado em Sarajevo disparou uma reação em cadeia que arrastou quase toda a Europa para a primeira guerra industrial da história. Em pouco mais de um minuto, entenda com mapas reais como a Primeira Guerra Mundial começou, avançou pelas frentes de batalha e derrubou quatro grandes impérios.\n\nNo início do século XX, a Europa vivia sob a tensão de alianças militares rivais. Quando o arquiduque Francisco Ferdinando, herdeiro do Império Austro-Húngaro, foi assassinado em 28 de junho de 1914, tratados de defesa puxaram rapidamente Alemanha e Áustria-Hungria (Potências Centrais) contra França, Reino Unido e Rússia (Tríplice Entente).\n\nNeste episódio do Linhas de Fronteira, você acompanha no mapa cada virada decisiva do conflito:\n• O Plano Schlieffen alemão atravessando a Bélgica rumo a Paris e o impasse das trincheiras no rio Marne;\n• A gigantesca Frente Oriental contra o Império Russo e o bloqueio naval britânico no Mar do Norte;\n• O ano decisivo de 1917, marcado pela saída da Rússia após a Revolução Russa e pela entrada dos Estados Unidos ao lado dos Aliados;\n• O impacto brutal da guerra industrial — metralhadoras, tanques, aviões e gás químico — que deixou cerca de 20 milhões de mortos entre soldados e civis;\n• O Armistício de 11 de novembro de 1918, a queda dos impérios Alemão, Austro-Húngaro, Otomano e Russo, e o Tratado de Versalhes que redesenhou as fronteiras do mundo.\n\nSe você gosta de entender guerras, impérios e geopolítica através de mapas claros e diretos, inscreva-se no Linhas de Fronteira e comente qual conflito histórico você quer ver no próximo episódio!\n\n#PrimeiraGuerraMundial #HistoriaEmMapas #Geopolitica #LinhasDeFronteira #HistoriaMilitar #MapasHistoricos #GrandeGuerra #1914 #ShortsDeHistoria #Historia\n",
+      "socialPack": {
+        "baseText": "TÍTULOS SUGERIDOS:\n1. Como a Primeira Guerra Mundial Começou e Redesenhou o Mapa da Europa (1914–1918)\n2. A Primeira Guerra Mundial Explicada em Mapas | O Fim de Quatro Impérios\n3. 1914: Como Um Único Atentado Incendiou Toda a Europa (Primeira Guerra Mundial)\n\n====================================================================\nDESCRIÇÃO PRONTA PARA COPIAR E COLAR NO YOUTUBE (~1.890 caracteres):\n====================================================================\n\nEm junho de 1914, um único atentado em Sarajevo disparou uma reação em cadeia que arrastou quase toda a Europa para a primeira guerra industrial da história. Em pouco mais de um minuto, entenda com mapas reais como a Primeira Guerra Mundial começou, avançou pelas frentes de batalha e derrubou quatro grandes impérios.\n\nNo início do século XX, a Europa vivia sob a tensão de alianças militares rivais. Quando o arquiduque Francisco Ferdinando, herdeiro do Império Austro-Húngaro, foi assassinado em 28 de junho de 1914, tratados de defesa puxaram rapidamente Alemanha e Áustria-Hungria (Potências Centrais) contra França, Reino Unido e Rússia (Tríplice Entente).\n\nNeste episódio do Linhas de Fronteira, você acompanha no mapa cada virada decisiva do conflito:\n• O Plano Schlieffen alemão atravessando a Bélgica rumo a Paris e o impasse das trincheiras no rio Marne;\n• A gigantesca Frente Oriental contra o Império Russo e o bloqueio naval britânico no Mar do Norte;\n• O ano decisivo de 1917, marcado pela saída da Rússia após a Revolução Russa e pela entrada dos Estados Unidos ao lado dos Aliados;\n• O impacto brutal da guerra industrial — metralhadoras, tanques, aviões e gás químico — que deixou cerca de 20 milhões de mortos entre soldados e civis;\n• O Armistício de 11 de novembro de 1918, a queda dos impérios Alemão, Austro-Húngaro, Otomano e Russo, e o Tratado de Versalhes que redesenhou as fronteiras do mundo.\n\nSe você gosta de entender guerras, impérios e geopolítica através de mapas claros e diretos, inscreva-se no Linhas de Fronteira e comente qual conflito histórico você quer ver no próximo episódio!\n\n#PrimeiraGuerraMundial #HistoriaEmMapas #Geopolitica #LinhasDeFronteira #HistoriaMilitar #MapasHistoricos #GrandeGuerra #1914 #ShortsDeHistoria #Historia\n",
+        "youtube": "Em junho de 1914, um único atentado em Sarajevo disparou uma reação em cadeia que arrastou quase toda a Europa para a primeira guerra industrial da história. Em pouco mais de um minuto, entenda com mapas reais como a Primeira Guerra Mundial começou, avançou pelas frentes de batalha e derrubou quatro grandes impérios.\n\nNo início do século XX, a Europa vivia sob a tensão de alianças militares rivais. Quando o arquiduque Francisco Ferdinando, herdeiro do Império Austro-Húngaro, foi assassinado em 28 de junho de 1914, tratados de defesa puxaram rapidamente Alemanha e Áustria-Hungria (Potências Centrais) contra França, Reino Unido e Rússia (Tríplice Entente).\n\nNeste episódio do Linhas de Fronteira, você acompanha no mapa cada virada decisiva do conflito:\n• O Plano Schlieffen alemão atravessando a Bélgica rumo a Paris e o impasse das trincheiras no rio Marne;\n• A gigantesca Frente Oriental contra o Império Russo e o bloqueio naval britânico no Mar do Norte;\n• O ano decisivo de 1917, marcado pela saída da Rússia após a Revolução Russa e pela entrada dos Estados Unidos ao lado dos Aliados;\n• O impacto brutal da guerra industrial — metralhadoras, tanques, aviões e gás químico — que deixou cerca de 20 milhões de mortos entre soldados e civis;\n• O Armistício de 11 de novembro de 1918, a queda dos impérios Alemão, Austro-Húngaro, Otomano e Russo, e o Tratado de Versalhes que redesenhou as fronteiras do mundo.\n\nSe você gosta de entender guerras, impérios e geopolítica através de mapas claros e diretos, inscreva-se no Linhas de Fronteira e comente qual conflito histórico você quer ver no próximo episódio!\n\n#PrimeiraGuerraMundial #HistoriaEmMapas #Geopolitica #LinhasDeFronteira #HistoriaMilitar #MapasHistoricos #GrandeGuerra #1914 #ShortsDeHistoria #Historia",
+        "tiktok": "🗺️ Em junho de 1914, um único atentado em Sarajevo disparou uma reação em cadeia que arrastou quase toda a Europa para a primeira guerra industrial da história. Em pouco mais de um minuto, entenda com mapas reais como a Primeira Guerra Mundial começou, avançou pelas frentes de batalha e derrubou quatro grandes impérios.\n\nNo início do século XX, a Europa vivia sob a tensão de alianças militares rivais. Quando o arquiduque Francisco Ferdinando, herdeiro do Império Austro-Húngaro, foi assassinado em 28 de junho de 1914, tratados de defesa puxaram rapidamente Alemanha e Áustria-Hungria (Potências Centrais) contra França, Reino Unido e Rússia (Tríplice Entente).\n\nNeste episódio do Linhas de Fronteira, você acompanha no mapa cada virada decisiva do conflito:\n⚔️ O Plano Schlieffen alemão atravessando a Bélgica rumo a Paris e o impasse das trincheiras no rio Marne;\n⚔️ A gigantesca Frente Oriental contra o Império Russo e o bloqueio naval britânico no Mar do Norte;\n⚔️ O ano decisivo de 1917, marcado pela saída da Rússia após a Revolução Russa e pela entrada dos Estados Unidos ao lado dos Aliados;\n⚔️ O impacto brutal da guerra industrial — metralhadoras, tanques, aviões e gás químico — que deixou cerca de 20 milhões de mortos entre soldados e civis;\n⚔️ O Armistício de 11 de novembro de 1918, a queda dos impérios Alemão, Austro-Húngaro, Otomano e Russo, e o Tratado de Versalhes que redesenhou as fronteiras do mundo.\n\nQual guerra ou império você quer ver explicado no próximo mapa? Comenta aqui 👇\nSiga o @LinhasDeFronteira para mais história em mapas.\n\n#PrimeiraGuerraMundial #HistoriaEmMapas #Geopolitica #LinhasDeFronteira #HistoriaMilitar #MapasHistoricos #TikTokHistoria",
+        "instagram": "📍 Em junho de 1914, um único atentado em Sarajevo disparou uma reação em cadeia que arrastou quase toda a Europa para a primeira guerra industrial da história. Em pouco mais de um minuto, entenda com mapas reais como a Primeira Guerra Mundial começou, avançou pelas frentes de batalha e derrubou quatro grandes impérios.\n\nNo início do século XX, a Europa vivia sob a tensão de alianças militares rivais. Quando o arquiduque Francisco Ferdinando, herdeiro do Império Austro-Húngaro, foi assassinado em 28 de junho de 1914, tratados de defesa puxaram rapidamente Alemanha e Áustria-Hungria (Potências Centrais) contra França, Reino Unido e Rússia (Tríplice Entente).\n\nNeste episódio do Linhas de Fronteira, você acompanha no mapa cada virada decisiva do conflito:\n• O Plano Schlieffen alemão atravessando a Bélgica rumo a Paris e o impasse das trincheiras no rio Marne;\n• A gigantesca Frente Oriental contra o Império Russo e o bloqueio naval britânico no Mar do Norte;\n• O ano decisivo de 1917, marcado pela saída da Rússia após a Revolução Russa e pela entrada dos Estados Unidos ao lado dos Aliados;\n• O impacto brutal da guerra industrial — metralhadoras, tanques, aviões e gás químico — que deixou cerca de 20 milhões de mortos entre soldados e civis;\n• O Armistício de 11 de novembro de 1918, a queda dos impérios Alemão, Austro-Húngaro, Otomano e Russo, e o Tratado de Versalhes que redesenhou as fronteiras do mundo.\n\n💾 Salve este Reels para rever depois e siga @LinhasDeFronteira para acompanhar novas guerras explicadas em mapas.\n\nComente abaixo qual conflito histórico você quer ver no próximo episódio! 👇\n\n#PrimeiraGuerraMundial #HistoriaEmMapas #Geopolitica #LinhasDeFronteira #HistoriaMilitar #MapasHistoricos #ReelsDeHistoria"
+      }
+    },
+    {
+      "id": "guerra_dos_30_anos",
+      "title": "Guerra dos 30 Anos — A Guerra que Redesenhou a Europa",
+      "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox (Tempo Livre + Legendas)",
+      "duration": 74.0,
+      "hasSubtitles": true,
+      "narrationText": "Em 1618, a Europa vivia dividida entre católicos e protestantes. Em Praga, nobres protestantes jogaram enviados do imperador católico pela janela de um castelo. Esse ato, a Defenestração de Praga, acendeu a Guerra dos Trinta Anos. No início, parecia apenas uma disputa religiosa dentro do Sacro Império. Mas logo as grandes potências viram a chance de derrubar o poder da dinastia dos Habsburgo. A fé virou pretexto para uma guerra total por poder. Primeiro, as forças imperiais esmagaram a Boêmia e avançaram até o rio Reno. Em 1630, o rei sueco Gustavo Adolfo invadiu o norte da Alemanha com táticas modernas, virando o conflito. Pouco depois, até a França católica entrou na guerra contra os Habsburgo, temendo ficar cercada por rivais. Por três décadas, saques, fome e epidemias devastaram a Europa Central, matando cerca de oito milhões de pessoas — quase um terço da população alemã. Exaustas, as potências assinaram a Paz de Vestfália em 1648. O tratado redesenhou a Europa e fundou o sistema moderno de Estados soberanos.",
+      "yearRange": "1618–1648",
+      "projectFile": "projects/guerra_dos_30_anos.json",
+      "projectUrl": "/studio/projects/guerra_dos_30_anos.json",
+      "editorUrl": "/studio/index.html?project=projects/guerra_dos_30_anos.json",
+      "mp4": {
+        "name": "guerra_dos_30_anos_9x16.mp4",
+        "url": "/output/guerra_dos_30_anos_9x16.mp4",
+        "sizeBytes": 21828705,
+        "sizeLabel": "20.82 MB",
+        "mtime": 1796336366
+      },
+      "thumb16x9": null,
+      "thumb9x16": null,
+      "qaSheet": {
+        "name": "qa_primeira_guerra_mundial.png",
+        "url": "/output/qa_primeira_guerra_mundial.png",
+        "sizeBytes": 1609448,
+        "sizeLabel": "1.53 MB",
+        "mtime": 1796339579
+      },
+      "portrait": {
+        "name": "gustavus_portrait_cutout.png",
+        "url": "/studio/assets/gustavus_portrait_cutout.png",
+        "sizeBytes": 1453494,
+        "sizeLabel": "1.39 MB",
+        "mtime": 1796335604
+      },
+      "audioMix": null,
+      "descriptionFile": {
+        "name": "guerra_dos_30_anos_youtube_descricao.txt",
+        "url": "/output/guerra_dos_30_anos_youtube_descricao.txt",
+        "sizeBytes": 1948,
+        "sizeLabel": "2 KB",
+        "mtime": 1796343680
+      },
+      "descriptionText": "TÍTULOS SUGERIDOS:\n1. A Guerra dos Trinta Anos Explicada em Mapas (1618–1648)\n2. Como Uma Revolta em Praga Devastou a Europa por 30 Anos\n3. A Paz de Vestfália: A Guerra que Criou a Europa Moderna\n\n====================================================================\nDESCRIÇÃO BASE:\n====================================================================\n\nEm 1618, uma revolta religiosa em Praga acendeu um dos conflitos mais destrutivos da história europeia: a Guerra dos Trinta Anos. Entenda com mapas reais como uma disputa dentro do Sacro Império se transformou em uma guerra total entre potências e redesenhou toda a Europa.\n\nO estopim foi a Defenestração de Praga, quando nobres protestantes da Boêmia rejeitaram o imperador católico Habsburgo. Em poucos anos, o conflito ultrapassou a questão religiosa e envolveu Áustria, Espanha, Suécia e até a França católica lutando ao lado dos protestantes contra o domínio dos Habsburgo.\n\nNeste episódio do Linhas de Fronteira, você acompanha no mapa:\n• O estopim na Boêmia em 1618 e a ofensiva imperial a partir de Viena rumo ao rio Reno;\n• A invasão sueca de Gustavo II Adolfo em 1630, revolucionando as táticas militares no norte da Alemanha;\n• A virada geopolítica de 1635, quando a França entrou contra os Habsburgo e o Caminho Espanhol ligou a Itália a Flandres;\n• A devastação brutal da Europa Central — com cerca de 8 milhões de mortos, quase um terço da população das terras alemãs;\n• A Paz de Vestfália em 1648, que encerrou 30 anos de guerra e fundou o sistema moderno de Estados soberanos.\n\nSe você gosta de entender guerras, impérios e geopolítica através de mapas claros e diretos, inscreva-se no Linhas de Fronteira e comente qual conflito histórico você quer ver no próximo episódio!\n\n#GuerraDosTrintaAnos #HistoriaEmMapas #Geopolitica #LinhasDeFronteira #PazDeVestfalia #HistoriaDaEuropa #HistoriaMilitar #MapasHistoricos #Historia\n",
+      "socialPack": null
+    },
+    {
+      "id": "gengis_khan_1206",
+      "title": "Gêngis Khan — O Início de um Império",
+      "subtitle": "Micro-Documentário Editorial · Estilo Vox",
+      "duration": 15.0,
+      "hasSubtitles": false,
+      "narrationText": "Em 1206, Temüjin unificou os mongóis e se tornou Gêngis Khan. Suas conquistas mudariam o mapa da Ásia.",
+      "yearRange": "1206–1227",
+      "projectFile": "projects/gengis_khan_1206.json",
+      "projectUrl": "/studio/projects/gengis_khan_1206.json",
+      "editorUrl": "/studio/index.html?project=projects/gengis_khan_1206.json",
+      "mp4": {
+        "name": "gengis_khan_1206_15s.mp4",
+        "url": "/output/gengis_khan_1206_15s.mp4",
+        "sizeBytes": 19184467,
+        "sizeLabel": "18.30 MB",
+        "mtime": 1796335351
+      },
+      "thumb16x9": null,
+      "thumb9x16": null,
+      "qaSheet": {
+        "name": "qa_contact_sheet.png",
+        "url": "/output/qa_contact_sheet.png",
+        "sizeBytes": 1177291,
+        "sizeLabel": "1.12 MB",
+        "mtime": 1796335351
+      },
+      "portrait": {
+        "name": "genghis_portrait_cutout.png",
+        "url": "/studio/assets/genghis_portrait_cutout.png",
+        "sizeBytes": 1319209,
+        "sizeLabel": "1.26 MB",
+        "mtime": 1796334151
+      },
+      "audioMix": {
+        "name": "gengis_khan_mix.mp3",
+        "url": "/studio/assets/audio/gengis_khan_mix.mp3",
+        "sizeBytes": 361196,
+        "sizeLabel": "353 KB",
+        "mtime": 1796334692
+      },
+      "descriptionFile": {
+        "name": "gengis_khan_1206_youtube_descricao.txt",
+        "url": "/output/gengis_khan_1206_youtube_descricao.txt",
+        "sizeBytes": 1371,
+        "sizeLabel": "1 KB",
+        "mtime": 1796343681
+      },
+      "descriptionText": "TÍTULOS SUGERIDOS:\n1. Gêngis Khan em 15 Segundos: O Início do Maior Império Contínuo da História\n2. 1206: Como Temüjin se Tornou Gêngis Khan e Mudou o Mapa da Ásia\n3. A Expansão do Império Mongol Explicada em Mapas (1206–1227)\n\n====================================================================\nDESCRIÇÃO BASE:\n====================================================================\n\nEm 1206, nas estepes da Mongólia, Temüjin unificou as tribos nômades e foi proclamado Gêngis Khan — o soberano universal. Em apenas duas décadas, suas campanhas militares mudariam para sempre o mapa da Ásia.\n\nNeste episódio do Linhas de Fronteira, você acompanha no mapa real da Eurásia:\n• A unificação das tribos mongóis no Planalto da Mongólia (Kurultai de 1206);\n• As ofensivas contra Xia Ocidental e o norte da China (Dinastia Jin);\n• O avanço fulminante pela Ásia Central e a queda do Império Corásmio;\n• A lendária expedição de reconhecimento de Subutai e Jebe contornando o Mar Cáspio até o Cáucaso e o rio Kalka.\n\nSe você gosta de entender guerras, impérios e geopolítica através de mapas claros e diretos, inscreva-se no Linhas de Fronteira e comente qual império você quer ver no próximo vídeo!\n\n#GengisKhan #ImperioMongol #HistoriaEmMapas #LinhasDeFronteira #Geopolitica #HistoriaMilitar #MapasHistoricos #Asia #Historia\n",
+      "socialPack": null
+    }
+  ],
+  "assets": {
+    "portraits": [
+      {
+        "name": "franz_ferdinand_cutout.png",
+        "url": "/studio/assets/franz_ferdinand_cutout.png",
+        "sizeBytes": 1660543,
+        "sizeLabel": "1.58 MB",
+        "mtime": 1796338075
+      },
+      {
+        "name": "genghis_portrait_cutout.png",
+        "url": "/studio/assets/genghis_portrait_cutout.png",
+        "sizeBytes": 1319209,
+        "sizeLabel": "1.26 MB",
+        "mtime": 1796334151
+      },
+      {
+        "name": "gustavus_portrait_cutout.png",
+        "url": "/studio/assets/gustavus_portrait_cutout.png",
+        "sizeBytes": 1453494,
+        "sizeLabel": "1.39 MB",
+        "mtime": 1796335604
+      }
+    ],
+    "maps": [
+      {
+        "name": "maps_eurasia.js",
+        "url": "/studio/maps_eurasia.js",
+        "sizeBytes": 336576,
+        "sizeLabel": "329 KB",
+        "mtime": 1796334154
+      },
+      {
+        "name": "maps_europe.js",
+        "url": "/studio/maps_europe.js",
+        "sizeBytes": 184303,
+        "sizeLabel": "180 KB",
+        "mtime": 1796335579
+      },
+      {
+        "name": "maps_ww1_europe.js",
+        "url": "/studio/maps_ww1_europe.js",
+        "sizeBytes": 184461,
+        "sizeLabel": "180 KB",
+        "mtime": 1796337966
+      }
+    ]
+  },
+  "workspacePath": "C:\\Users\\luizc\\.gemini\\antigravity\\scratch\\war-history-vox-studio\\deploy"
+}
