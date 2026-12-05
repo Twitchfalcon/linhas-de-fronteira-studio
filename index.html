@@ -301,6 +301,64 @@
     .limit-bar.warn { background: var(--yellow); }
     .limit-bar.over { background: #e53e3e; }
     .pill-over { background: rgba(229, 62, 62, 0.22); color: #fc8181; border-color: rgba(229, 62, 62, 0.55); }
+    .pill-blue { background: rgba(66, 153, 225, 0.18); color: #90cdf4; border-color: rgba(66, 153, 225, 0.45); }
+    .pill-purple { background: rgba(159, 122, 234, 0.18); color: #d6bcfa; border-color: rgba(159, 122, 234, 0.45); }
+    .pill-red { background: rgba(198, 40, 40, 0.22); color: #feb2b2; border-color: rgba(198, 40, 40, 0.5); }
+
+    /* Automation & Calendar Tab */
+    .auto-top-grid {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-bottom: 18px;
+    }
+    .kpi-big {
+      font-family: "Oswald", sans-serif; font-size: 32px; font-weight: 700; color: var(--yellow); line-height: 1.1;
+    }
+    .cal-toolbar {
+      display: flex; gap: 10px; align-items: center; flex-wrap: wrap;
+      margin-bottom: 14px; padding: 12px 14px; background: #161411;
+      border: 1px solid var(--border); border-radius: 8px;
+    }
+    .cal-toolbar input, .cal-toolbar select, .auto-field input, .auto-field select {
+      background: #100f0d; color: var(--text); border: 1px solid #443e34;
+      border-radius: 6px; padding: 7px 10px; font-size: 12.5px;
+    }
+    .cal-table-wrap {
+      overflow-x: auto; max-height: 62vh; overflow-y: auto;
+      border: 1px solid var(--border); border-radius: 8px; background: #141210;
+    }
+    .cal-table {
+      width: 100%; border-collapse: collapse; font-size: 12.5px;
+    }
+    .cal-table th {
+      position: sticky; top: 0; z-index: 5; background: #1d1a16;
+      text-align: left; padding: 10px 12px; font-family: "JetBrains Mono", monospace;
+      font-size: 11px; color: var(--yellow); border-bottom: 1px solid var(--border);
+      text-transform: uppercase; letter-spacing: 0.06em;
+    }
+    .cal-table td {
+      padding: 8px 12px; border-bottom: 1px solid #26231e; vertical-align: middle;
+    }
+    .cal-table tr:hover td { background: #1c1a16; }
+    .cal-table tr.is-today td { background: rgba(246, 207, 59, 0.08); }
+    .cal-topic-input {
+      width: 100%; min-width: 220px; background: transparent; color: var(--paper);
+      border: 1px solid transparent; border-radius: 4px; padding: 5px 7px; font-size: 12.5px;
+    }
+    .cal-topic-input:hover, .cal-topic-input:focus {
+      background: #100f0d; border-color: #4a4337; outline: none;
+    }
+    .cal-status-select {
+      background: #100f0d; color: var(--text); border: 1px solid #443e34;
+      border-radius: 5px; padding: 4px 8px; font-family: "JetBrains Mono", monospace;
+      font-size: 11px; font-weight: 700; cursor: pointer;
+    }
+    .cal-status-select.st-FEITO { border-color: rgba(56, 161, 105, 0.7); color: #68d391; }
+    .cal-status-select.st-PRODUZIDO { border-color: rgba(246, 207, 59, 0.7); color: var(--yellow); }
+    .cal-status-select.st-PENDENTE { border-color: #443e34; color: var(--muted); }
+    .auto-field { display: flex; flex-direction: column; gap: 5px; margin-bottom: 9px; }
+    .auto-field label { font-family: "JetBrains Mono", monospace; font-size: 10.5px; color: var(--muted); text-transform: uppercase; }
+    @media (max-width: 1180px) {
+      .auto-top-grid { grid-template-columns: 1fr; }
+    }
 
     @media (max-width: 1180px) {
       .social-platforms-grid { grid-template-columns: 1fr; }
@@ -323,6 +381,7 @@
 
     <nav class="tabs">
       <button class="tab-btn active" data-tab="videos">📺 Vídeos &amp; Entregas</button>
+      <button class="tab-btn" data-tab="automation">🤖 Automação &amp; Calendário</button>
       <button class="tab-btn" data-tab="social">📣 Publicação Social</button>
       <button class="tab-btn" data-tab="editor">🎬 Editor ao Vivo</button>
       <button class="tab-btn" data-tab="branding">🎨 Identidade do Canal</button>
@@ -349,7 +408,185 @@
     </div>
   </section>
 
-  <!-- ABA 2: PUBLICAÇÃO SOCIAL (YOUTUBE 5000 · TIKTOK 4000 · INSTAGRAM 2200) -->
+  <!-- ABA 2: AUTOMAÇÃO & CALENDÁRIO (90 VÍDEOS + YOUTUBE API v3) -->
+  <section class="pane" id="pane-automation">
+    <div class="auto-top-grid">
+      <!-- Card 1: Progresso do Calendário -->
+      <div class="box">
+        <div class="box-head">
+          <h3>📅 Progresso do Calendário</h3>
+          <span class="pill pill-yellow" id="calPctBadge">0%</span>
+        </div>
+        <div style="display:flex;align-items:baseline;gap:10px;margin-bottom:10px;">
+          <div class="kpi-big" id="calDoneKpi">0 / 90</div>
+          <span style="font-size:12px;color:var(--muted);">publicados nas 3 redes</span>
+        </div>
+        <div class="limit-bar-wrap" style="height:8px;margin-bottom:12px;">
+          <div class="limit-bar" id="calProgressBar" style="width:0%"></div>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;font-size:11.5px;">
+          <span class="pill pill-ok" id="calCntFeito">FEITO: 0</span>
+          <span class="pill pill-yellow" id="calCntProduzido">PRODUZIDO: 0</span>
+          <span class="pill" id="calCntPendente">PENDENTE: 0</span>
+        </div>
+        <div style="margin-top:12px;font-size:11.5px;color:var(--muted);line-height:1.45;">
+          Arquivo sincronizado: <code style="color:var(--paper);">Desktop\Linhas de Fronteira\pautas.txt</code><br/>
+          Duração: <strong>livre</strong> (priorizando rigor histórico, até 180s).
+        </div>
+      </div>
+
+      <!-- Card 2: Agendamento & Conexões -->
+      <div class="box">
+        <div class="box-head">
+          <h3>⏰ Automação Diária</h3>
+          <span class="pill pill-ok" id="autoTzBadge">America/Sao_Paulo</span>
+        </div>
+        <div style="display:flex;gap:8px;align-items:center;margin-bottom:12px;">
+          <div class="auto-field" style="margin:0;flex:1;">
+            <label>Horário diário (3 vídeos/dia)</label>
+            <input type="time" id="autoTimeInput" value="09:00" />
+          </div>
+          <button class="btn btn-primary" id="btnSaveAutoTime" style="margin-top:17px;">💾 Salvar Horário</button>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:7px;font-size:12px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <span>▶ YouTube Data API v3 (Linhas de Fronteira)</span>
+            <span class="pill pill-ok" id="ytApiBadge">Verificando...</span>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <span>♪ TikTok Studio (Navegador · # confirmados)</span>
+            <span class="pill pill-ok">Validado</span>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <span>📷 Instagram @linhasdefronteira (Navegador)</span>
+            <span class="pill pill-ok">Validado</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3: Envio Rápido YouTube (1 Clique) -->
+      <div class="box">
+        <div class="box-head">
+          <h3>🚀 Envio Direto YouTube (API v3)</h3>
+          <span class="pill pill-red">Sem bloqueio</span>
+        </div>
+        <div class="auto-field">
+          <label>Episódio com MP4 pronto</label>
+          <select id="ytQuickEp"></select>
+        </div>
+        <div class="auto-field">
+          <label>Título YouTube (padrão oficial)</label>
+          <input type="text" id="ytQuickTitle" placeholder="Ex.: Primeira Guerra Mundial (1914-1918)" maxlength="100" />
+        </div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;">
+          <div class="auto-field" style="margin-bottom:8px;">
+            <label>Playlist</label>
+            <select id="ytQuickPlaylist">
+              <option value="Grandes Guerras">Grandes Guerras</option>
+              <option value="Curiosidades Geopolíticas">Curiosidades Geopolíticas</option>
+              <option value="Impérios e Civilizações">Impérios e Civilizações</option>
+              <option value="">Sem playlist</option>
+            </select>
+          </div>
+          <div class="auto-field" style="margin-bottom:8px;">
+            <label>Visibilidade</label>
+            <select id="ytQuickPrivacy">
+              <option value="private">Privado (teste)</option>
+              <option value="unlisted">Não listado</option>
+              <option value="public">Público</option>
+            </select>
+          </div>
+        </div>
+        <button class="btn btn-red" id="btnYtQuickUpload" style="width:100%;justify-content:center;">▶ Enviar Agora para o YouTube</button>
+        <div id="ytQuickResult" style="margin-top:8px;font-size:11.5px;color:var(--muted);word-break:break-all;"></div>
+      </div>
+    </div>
+
+    <!-- Tabela de 90 Pautas -->
+    <div class="box" style="margin-bottom:18px;">
+      <div class="box-head">
+        <h3>📋 Calendário Editorial Interativo (90 Vídeos · pautas.txt)</h3>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button class="btn" id="btnCalToday">📅 Filtrar Hoje</button>
+          <button class="btn" id="btnCalClear">Mostrar Todos</button>
+          <button class="btn btn-primary" id="btnCalSaveAll">💾 Salvar Alterações em pautas.txt</button>
+        </div>
+      </div>
+
+      <div class="cal-toolbar">
+        <input type="text" id="calSearch" placeholder="🔍 Buscar tema ou data (ex.: 06/12, Roma, Vietnã)..." style="flex:1;min-width:220px;" />
+        <select id="calFilterPlaylist">
+          <option value="">Todas as Playlists</option>
+          <option value="Grandes Guerras">Grandes Guerras</option>
+          <option value="Curiosidades Geopolíticas">Curiosidades Geopolíticas</option>
+          <option value="Impérios e Civilizações">Impérios e Civilizações</option>
+        </select>
+        <select id="calFilterStatus">
+          <option value="">Todos os Status</option>
+          <option value="PENDENTE">PENDENTE</option>
+          <option value="PRODUZIDO">PRODUZIDO</option>
+          <option value="FEITO">FEITO</option>
+        </select>
+        <span class="pill" id="calVisibleCount">0 exibidos</span>
+      </div>
+
+      <!-- Adicionar nova pauta rápida -->
+      <div class="cal-toolbar" style="background:#191713;">
+        <span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--yellow);font-weight:700;">+ NOVA PAUTA:</span>
+        <input type="text" id="newCalDate" placeholder="DD/MM/AAAA" style="width:115px;" />
+        <select id="newCalPlaylist">
+          <option value="Grandes Guerras">Grandes Guerras</option>
+          <option value="Curiosidades Geopolíticas">Curiosidades Geopolíticas</option>
+          <option value="Impérios e Civilizações">Impérios e Civilizações</option>
+        </select>
+        <input type="text" id="newCalTopic" placeholder="Digite o novo tema..." style="flex:1;min-width:220px;" />
+        <button class="btn" id="btnAddCalRow">+ Adicionar</button>
+      </div>
+
+      <div class="cal-table-wrap">
+        <table class="cal-table">
+          <thead>
+            <tr>
+              <th style="width:105px;">Data</th>
+              <th style="width:195px;">Playlist</th>
+              <th>Tema (editável)</th>
+              <th style="width:260px;">Título YouTube (Padrão)</th>
+              <th style="width:135px;">Status</th>
+              <th style="width:155px;">Ações</th>
+            </tr>
+          </thead>
+          <tbody id="calTableBody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Regras Oficiais Integradas -->
+    <div class="box">
+      <div class="box-head">
+        <h3>📌 Regras Oficiais Integradas à Skill war-history-vox-director</h3>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;font-size:12.5px;color:var(--muted);line-height:1.5;">
+        <div>
+          <strong style="color:var(--yellow);">Títulos YouTube (somente YT):</strong><br/>
+          • <em>Grandes Guerras:</em> <code>Conflito (Ano-Ano)</code><br/>
+          • <em>Curiosidades:</em> <code>Como foi [tema]</code> ou adaptação natural<br/>
+          • <em>Impérios:</em> <code>Como surgiu o [Império]</code>
+        </div>
+        <div>
+          <strong style="color:var(--yellow);">TikTok &amp; Instagram:</strong><br/>
+          • Sem campo de título separado (só descrição/legenda)<br/>
+          • Confirmação obrigatória de cada <code>#</code> clicando no último caractere + 1º popup<br/>
+          • Capa 9:16 aplicada automaticamente
+        </div>
+        <div>
+          <strong style="color:var(--yellow);">Integração no Chat:</strong><br/>
+          • Clique em <strong>📋 Comando</strong> em qualquer linha acima e cole no chat <em>Linhas de Fronteira</em> para produzir e publicar sob demanda.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABA 3: PUBLICAÇÃO SOCIAL (YOUTUBE 5000 · TIKTOK 4000 · INSTAGRAM 2200) -->
   <section class="pane" id="pane-social">
     <div class="social-top-bar">
       <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
@@ -718,6 +955,14 @@
         loadEpisodeIntoSocial(chosen.id);
       }
 
+      // Populate Quick YouTube Upload episode selector & calendar fallback
+      populateYtQuickSelect(cat.episodes);
+      if (!IS_LOCAL_API && cat.calendar && cat.calendar.items) {
+        CALENDAR_ITEMS = cat.calendar.items;
+        CALENDAR_EXTRAS = cat.calendar.extras || [];
+        renderCalendarTable();
+      }
+
       // Assets tab
       document.getElementById("portraitsGrid").innerHTML = cat.assets.portraits.map((p) => {
         const pu = resolveAssetUrl(p.url);
@@ -1035,7 +1280,287 @@
       showToast("Versões salvas neste navegador!");
     });
 
+    // =========================================================================
+    // PAINEL VISUAL DE AUTOMAÇÃO, CALENDÁRIO (90 VÍDEOS) & YOUTUBE API v3
+    // =========================================================================
+    let CALENDAR_ITEMS = [];
+    let CALENDAR_EXTRAS = [];
+    let AUTO_STATE = null;
+
+    function getTodayBr() {
+      const now = new Date();
+      const dd = String(now.getDate()).padStart(2, "0");
+      const mm = String(now.getMonth() + 1).padStart(2, "0");
+      const yyyy = now.getFullYear();
+      return `${dd}/${mm}/${yyyy}`;
+    }
+
+    function suggestYoutubeTitle(playlist, topic, yearRange) {
+      const t = (topic || "").trim();
+      if (!t) return "";
+      if (playlist === "Impérios e Civilizações") {
+        if (/^como surgiu/i.test(t)) return t;
+        return `Como surgiu o ${t}`;
+      }
+      if (playlist === "Curiosidades Geopolíticas") {
+        if (/^(por que|como |qual )/i.test(t) || t.endsWith("?")) return t;
+        const firstWord = t.split(/\s+/)[0].toLowerCase();
+        if (["a", "o", "as", "os"].includes(firstWord)) {
+          return `Como foi ${t.charAt(0).toLowerCase() + t.slice(1)}`;
+        }
+        return `Como foi ${t}`;
+      }
+      if (yearRange) return `${t} (${yearRange.replace(/–/g, "-")})`;
+      return `${t} (Ano-Ano)`;
+    }
+
+    function playlistBadgeClass(pl) {
+      if (pl === "Grandes Guerras") return "pill-red";
+      if (pl === "Curiosidades Geopolíticas") return "pill-blue";
+      if (pl === "Impérios e Civilizações") return "pill-purple";
+      return "";
+    }
+
+    function populateYtQuickSelect(episodes) {
+      const sel = document.getElementById("ytQuickEp");
+      if (!sel) return;
+      sel.innerHTML = "";
+      const ready = (episodes || []).filter((e) => e.mp4);
+      for (const ep of ready) {
+        const opt = document.createElement("option");
+        opt.value = ep.id;
+        opt.textContent = `${ep.title} (${ep.mp4.sizeLabel})`;
+        sel.appendChild(opt);
+      }
+      if (!ready.length) {
+        const opt = document.createElement("option");
+        opt.value = "";
+        opt.textContent = "Nenhum MP4 pronto encontrado";
+        sel.appendChild(opt);
+      }
+      syncYtQuickTitle();
+    }
+
+    function syncYtQuickTitle() {
+      const sel = document.getElementById("ytQuickEp");
+      const titleInput = document.getElementById("ytQuickTitle");
+      const plSel = document.getElementById("ytQuickPlaylist");
+      if (!sel || !CATALOG) return;
+      const ep = CATALOG.episodes.find((e) => e.id === sel.value);
+      if (!ep) return;
+      const cleanName = (ep.title || "").split("—")[0].trim();
+      titleInput.value = suggestYoutubeTitle(plSel.value, cleanName, ep.yearRange || "");
+    }
+
+    function renderCalendarTable() {
+      const tbody = document.getElementById("calTableBody");
+      if (!tbody) return;
+      const q = (document.getElementById("calSearch").value || "").trim().toLowerCase();
+      const plFilter = document.getElementById("calFilterPlaylist").value;
+      const stFilter = document.getElementById("calFilterStatus").value;
+      const today = getTodayBr();
+
+      const total = CALENDAR_ITEMS.length;
+      const feito = CALENDAR_ITEMS.filter((r) => r.status === "FEITO").length;
+      const produzido = CALENDAR_ITEMS.filter((r) => r.status === "PRODUZIDO").length;
+      const pendente = CALENDAR_ITEMS.filter((r) => r.status === "PENDENTE").length;
+      const pct = total ? Math.round((feito / total) * 100) : 0;
+
+      document.getElementById("calDoneKpi").textContent = `${feito} / ${total}`;
+      document.getElementById("calPctBadge").textContent = `${pct}%`;
+      document.getElementById("calProgressBar").style.width = `${pct}%`;
+      document.getElementById("calCntFeito").textContent = `FEITO: ${feito}`;
+      document.getElementById("calCntProduzido").textContent = `PRODUZIDO: ${produzido}`;
+      document.getElementById("calCntPendente").textContent = `PENDENTE: ${pendente}`;
+
+      tbody.innerHTML = "";
+      let visible = 0;
+      CALENDAR_ITEMS.forEach((row, idx) => {
+        if (plFilter && row.playlist !== plFilter) return;
+        if (stFilter && row.status !== stFilter) return;
+        if (q && !`${row.date} ${row.playlist} ${row.topic}`.toLowerCase().includes(q)) return;
+        visible++;
+
+        const tr = document.createElement("tr");
+        if (row.date === today) tr.classList.add("is-today");
+
+        const ytPreview = suggestYoutubeTitle(row.playlist, row.topic, "");
+        const promptCmd = `Use a skill war-history-vox-director para processar a pauta de ${row.date} (${row.playlist}): "${row.topic}". Produza o vídeo com duração livre e rigor histórico (se ainda não estiver pronto), salve em C:\\Users\\luizc\\Desktop\\Linhas de Fronteira, publique no YouTube (via youtube_upload.py na playlist "${row.playlist}" seguindo o padrão oficial de títulos), TikTok e Instagram (confirmando cada # no popup) e marque como [FEITO] em pautas.txt.`;
+
+        tr.innerHTML = `
+          <td style="font-family:'JetBrains Mono',monospace;font-weight:700;white-space:nowrap;">
+            ${row.date}${row.date === today ? ' <span class="pill pill-yellow">HOJE</span>' : ""}
+          </td>
+          <td><span class="pill ${playlistBadgeClass(row.playlist)}">${row.playlist}</span></td>
+          <td><input class="cal-topic-input" data-idx="${idx}" value="${row.topic.replace(/"/g, "&quot;")}" /></td>
+          <td style="font-size:11.5px;color:var(--muted);">${ytPreview.replace(/</g, "&lt;")}</td>
+          <td>
+            <select class="cal-status-select st-${row.status}" data-idx="${idx}">
+              <option value="PENDENTE" ${row.status === "PENDENTE" ? "selected" : ""}>PENDENTE</option>
+              <option value="PRODUZIDO" ${row.status === "PRODUZIDO" ? "selected" : ""}>PRODUZIDO</option>
+              <option value="FEITO" ${row.status === "FEITO" ? "selected" : ""}>FEITO</option>
+            </select>
+          </td>
+          <td style="white-space:nowrap;">
+            <button class="btn" style="padding:5px 9px;font-size:11px;" data-copy-prompt="${idx}" title="Copiar comando pronto para colar no chat">📋 Comando</button>
+            <button class="btn" style="padding:5px 8px;font-size:11px;" data-del-row="${idx}" title="Remover linha">🗑</button>
+          </td>
+        `;
+        tr.querySelector(`[data-copy-prompt="${idx}"]`).addEventListener("click", () => {
+          copyText(promptCmd, `Comando de "${row.topic}" copiado! Cole no chat.`);
+        });
+        tr.querySelector(`[data-del-row="${idx}"]`).addEventListener("click", () => {
+          CALENDAR_ITEMS.splice(idx, 1);
+          renderCalendarTable();
+          saveCalendarToDisk(true);
+        });
+        tr.querySelector(".cal-topic-input").addEventListener("change", (e) => {
+          CALENDAR_ITEMS[idx].topic = e.target.value.trim();
+          renderCalendarTable();
+          saveCalendarToDisk(true);
+        });
+        tr.querySelector(".cal-status-select").addEventListener("change", (e) => {
+          CALENDAR_ITEMS[idx].status = e.target.value;
+          renderCalendarTable();
+          saveCalendarToDisk(true);
+        });
+        tbody.appendChild(tr);
+      });
+      document.getElementById("calVisibleCount").textContent = `${visible} exibidos`;
+    }
+
+    async function loadAutomationPanel() {
+      if (!IS_LOCAL_API) {
+        document.getElementById("ytApiBadge").textContent = "Modo Local";
+        document.getElementById("ytApiBadge").className = "pill pill-yellow";
+        return;
+      }
+      try {
+        const resp = await fetch("/api/automation", { cache: "no-store" });
+        if (!resp.ok) return;
+        const data = await resp.json();
+        AUTO_STATE = data.automation;
+        CALENDAR_ITEMS = (data.calendar && data.calendar.items) || [];
+        CALENDAR_EXTRAS = (data.calendar && data.calendar.extras) || [];
+
+        if (AUTO_STATE) {
+          document.getElementById("autoTimeInput").value = AUTO_STATE.scheduleTime || "09:00";
+          document.getElementById("autoTzBadge").textContent = AUTO_STATE.timezone || "America/Sao_Paulo";
+          const ytBadge = document.getElementById("ytApiBadge");
+          if (AUTO_STATE.youtubeApiReady) {
+            ytBadge.textContent = "✅ Conectado";
+            ytBadge.className = "pill pill-ok";
+          } else {
+            ytBadge.textContent = "⚠️ Autorizar OAuth";
+            ytBadge.className = "pill pill-yellow";
+          }
+        }
+        renderCalendarTable();
+      } catch {}
+    }
+
+    async function saveCalendarToDisk(silent) {
+      if (!IS_LOCAL_API) {
+        showToast("Edição do arquivo pautas.txt disponível no modo local (abrir_studio.bat).");
+        return;
+      }
+      const resp = await fetch("/api/calendar/save", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ items: CALENDAR_ITEMS, extras: CALENDAR_EXTRAS }),
+      });
+      const data = await resp.json();
+      if (data.ok) {
+        showToast(silent ? "pautas.txt atualizado!" : "Calendário salvo em Desktop\\Linhas de Fronteira\\pautas.txt!");
+      } else {
+        showToast("Erro ao salvar pautas.txt: " + (data.error || ""));
+      }
+    }
+
+    document.getElementById("calSearch").addEventListener("input", renderCalendarTable);
+    document.getElementById("calFilterPlaylist").addEventListener("change", renderCalendarTable);
+    document.getElementById("calFilterStatus").addEventListener("change", renderCalendarTable);
+    document.getElementById("btnCalToday").addEventListener("click", () => {
+      document.getElementById("calSearch").value = getTodayBr();
+      renderCalendarTable();
+    });
+    document.getElementById("btnCalClear").addEventListener("click", () => {
+      document.getElementById("calSearch").value = "";
+      document.getElementById("calFilterPlaylist").value = "";
+      document.getElementById("calFilterStatus").value = "";
+      renderCalendarTable();
+    });
+    document.getElementById("btnCalSaveAll").addEventListener("click", () => saveCalendarToDisk(false));
+
+    document.getElementById("btnAddCalRow").addEventListener("click", () => {
+      const date = (document.getElementById("newCalDate").value || getTodayBr()).trim();
+      const playlist = document.getElementById("newCalPlaylist").value;
+      const topic = document.getElementById("newCalTopic").value.trim();
+      if (!topic) { showToast("Digite o tema da nova pauta."); return; }
+      CALENDAR_ITEMS.push({ date, playlist, topic, status: "PENDENTE" });
+      document.getElementById("newCalTopic").value = "";
+      renderCalendarTable();
+      saveCalendarToDisk(false);
+    });
+
+    document.getElementById("btnSaveAutoTime").addEventListener("click", async () => {
+      if (!IS_LOCAL_API) { showToast("Disponível apenas no Studio local."); return; }
+      const time = document.getElementById("autoTimeInput").value;
+      const resp = await fetch("/api/automation/schedule", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ time }),
+      });
+      const data = await resp.json();
+      if (data.ok) {
+        showToast(`Horário da automação atualizado para ${data.automation.scheduleTime}!`);
+      } else {
+        showToast("Erro ao atualizar horário: " + (data.error || ""));
+      }
+    });
+
+    document.getElementById("ytQuickEp").addEventListener("change", syncYtQuickTitle);
+    document.getElementById("ytQuickPlaylist").addEventListener("change", syncYtQuickTitle);
+
+    document.getElementById("btnYtQuickUpload").addEventListener("click", async () => {
+      if (!IS_LOCAL_API) { showToast("Upload YouTube disponível no Studio local."); return; }
+      const btn = document.getElementById("btnYtQuickUpload");
+      const out = document.getElementById("ytQuickResult");
+      const payload = {
+        episodeId: document.getElementById("ytQuickEp").value,
+        title: document.getElementById("ytQuickTitle").value.trim(),
+        playlist: document.getElementById("ytQuickPlaylist").value,
+        privacy: document.getElementById("ytQuickPrivacy").value,
+      };
+      if (!payload.episodeId || !payload.title) {
+        showToast("Selecione um episódio MP4 e informe o título.");
+        return;
+      }
+      btn.disabled = true;
+      btn.textContent = "⏳ Enviando para o YouTube...";
+      out.textContent = "Aguarde o upload via YouTube Data API v3...";
+      try {
+        const resp = await fetch("/api/youtube/upload", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload),
+        });
+        const data = await resp.json();
+        if (data.ok && data.result) {
+          out.innerHTML = `✅ Enviado (${data.result.privacy}): <a href="${data.result.url}" target="_blank" style="color:var(--yellow);text-decoration:underline;">${data.result.url}</a>`;
+          showToast("Vídeo enviado para o YouTube com sucesso!");
+        } else {
+          out.textContent = "❌ " + (data.error || "Erro desconhecido");
+          showToast("Falha no envio ao YouTube.");
+        }
+      } finally {
+        btn.disabled = false;
+        btn.textContent = "▶ Enviar Agora para o YouTube";
+      }
+    });
+
     loadCatalog();
+    loadAutomationPanel();
   </script>
 </body>
 </html>
