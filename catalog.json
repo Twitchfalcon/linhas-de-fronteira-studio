@@ -20,6 +20,69 @@
   },
   "episodes": [
     {
+      "id": "guerras_napoleonicas",
+      "title": "Guerras Napoleônicas — Como Napoleão Redesenhou a Europa (1803–1815)",
+      "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox",
+      "duration": 135.2,
+      "hasSubtitles": true,
+      "narrationText": "Em 1803, a Europa mergulhou em uma sequência de conflitos que mudaria o destino do continente: as Guerras Napoleônicas. Depois da Revolução Francesa, um jovem general brilhante assumiu o poder em Paris e logo se coroou imperador: Napoleão Bonaparte. Enquanto espalhava leis modernas como o Código Civil pela Europa, Napoleão reorganizou o exército francês em corpos rápidos e independentes, a Grande Armée. Monarquias como Reino Unido, Áustria, Prússia e Rússia formaram coalizões sucessivas para tentar detê-lo. Nos mares, a Marinha britânica venceu em Trafalgar, garantindo que Londres jamais fosse invadida. Mas em terra, Napoleão parecia invencível: esmagou austríacos e russos em Austerlitz em 1805, derrotou a Prússia em Jena e colocou quase toda a Europa Central sob controle ou aliança francesa. Para sufocar a economia britânica, Napoleão decretou o Bloqueio Continental, proibindo a Europa de comerciar com o Reino Unido. Quando Portugal resistiu, tropas francesas invadiram Lisboa em 1807 — forçando a fuga da Corte Portuguesa para o Brasil — enquanto a guerrilha na Espanha abria uma ferida que drenava o exército francês. O ponto de ruptura veio em 1812, quando a Rússia rompeu o bloqueio. Napoleão marchou rumo a Moscou com mais de seiscentos mil soldados. Os russos recuaram queimando suprimentos e, quando o inverno chegou, o frio, a fome e os contra-ataques dizimaram a Grande Armée na retirada. Com o exército francês arrasado, a coalizão europeia avançou sobre a França após a Batalha de Leipzig e exilou Napoleão em 1814. Ele ainda escapou para os famosos Cem Dias, mas foi derrotado definitivamente em junho de 1815, em Waterloo, encerrando doze anos de guerra que deixaram cerca de cinco milhões de mortos. No Congresso de Viena, as potências redesenharam as fronteiras europeias para restaurar o equilíbrio de poder. Mesmo derrotado, Napoleão espalhou o nacionalismo, acelerou a independência na América Latina e marcou o nascimento da Europa moderna.",
+      "yearRange": "1803–1815",
+      "projectFile": "projects/guerras_napoleonicas.json",
+      "projectUrl": "/studio/projects/guerras_napoleonicas.json",
+      "editorUrl": "/studio/index.html?project=projects/guerras_napoleonicas.json",
+      "mp4": {
+        "name": "guerras_napoleonicas_9x16.mp4",
+        "url": "/output/guerras_napoleonicas_9x16.mp4",
+        "sizeBytes": 60998596,
+        "sizeLabel": "58.17 MB",
+        "mtime": 1796483966
+      },
+      "thumb16x9": {
+        "name": "guerras_napoleonicas_thumb_16x9.png",
+        "url": "/output/guerras_napoleonicas_thumb_16x9.png",
+        "sizeBytes": 1508907,
+        "sizeLabel": "1.44 MB",
+        "mtime": 1796483827
+      },
+      "thumb9x16": {
+        "name": "guerras_napoleonicas_thumb_9x16.png",
+        "url": "/output/guerras_napoleonicas_thumb_9x16.png",
+        "sizeBytes": 3112574,
+        "sizeLabel": "2.97 MB",
+        "mtime": 1796483830
+      },
+      "qaSheet": {
+        "name": "qa_guerras_napoleonicas.png",
+        "url": "/output/qa_guerras_napoleonicas.png",
+        "sizeBytes": 1857226,
+        "sizeLabel": "1.77 MB",
+        "mtime": 1796483776
+      },
+      "portrait": {
+        "name": "napoleon_cutout.png",
+        "url": "/studio/assets/napoleon_cutout.png",
+        "sizeBytes": 1583047,
+        "sizeLabel": "1.51 MB",
+        "mtime": 1796482618
+      },
+      "audioMix": {
+        "name": "napoleon_mix.mp3",
+        "url": "/studio/assets/audio/napoleon_mix.mp3",
+        "sizeBytes": 3246380,
+        "sizeLabel": "3.10 MB",
+        "mtime": 1796482774
+      },
+      "descriptionFile": {
+        "name": "guerras_napoleonicas_youtube_descricao.txt",
+        "url": "/output/guerras_napoleonicas_youtube_descricao.txt",
+        "sizeBytes": 2321,
+        "sizeLabel": "2 KB",
+        "mtime": 1796482499
+      },
+      "descriptionText": "TÍTULOS SUGERIDOS:\n1. As Guerras Napoleônicas Explicadas em Mapas (1803–1815)\n2. De Austerlitz a Waterloo: Como Napoleão Quase Dominou Toda a Europa\n3. Guerras Napoleônicas: O Bloqueio Continental, a Fuga da Corte ao Brasil e a Queda na Rússia\n\n====================================================================\nDESCRIÇÃO BASE:\n====================================================================\n\nEm 1803, a Europa mergulhou em doze anos de conflitos que mudaram para sempre o mapa do Ocidente: as Guerras Napoleônicas. Em menos de dois minutos, acompanhe em mapas reais como Napoleão Bonaparte levou o Império Francês ao auge em Austerlitz, invadiu a Península Ibérica, marchou rumo a Moscou e caiu definitivamente em Waterloo em 1815.\n\nApós a Revolução Francesa, Napoleão unificou a França sob leis modernas como o Código Civil e transformou o exército na Grande Armée — uma máquina militar rápida e dividida em corpos independentes que desafiou sucessivas coalizões formadas por Reino Unido, Áustria, Prússia e Rússia.\n\nNeste episódio do Linhas de Fronteira, você acompanha no mapa cada virada dessa era histórica:\n• A ascensão do Primeiro Império Francês em Paris e o choque contra as monarquias europeias;\n• O domínio britânico nos mares em Trafalgar (1805) versus as vitórias fulminantes de Napoleão em terra em Austerlitz (1805) e Jena (1806);\n• O Bloqueio Continental e a Guerra Peninsular (1807–1808): a invasão de Portugal que forçou a fuga da Corte Portuguesa para o Brasil e a guerrilha que desgastou as forças francesas na Espanha;\n• A campanha fatal da Rússia em 1812, quando mais de 600 mil soldados da Grande Armée marcharam até Moscou e foram dizimados pelo inverno e pela terra arrasada na retirada;\n• A derrota em Leipzig, o exílio em Elba, os Cem Dias, a queda definitiva em Waterloo (1815) e o Congresso de Viena, que redesenhou a Europa após cerca de 5 milhões de mortos.\n\nSe você gosta de entender guerras, impérios e geopolítica através de mapas claros e diretos, inscreva-se no Linhas de Fronteira e comente qual conflito histórico você quer ver no próximo episódio!\n\n#GuerrasNapoleonicas #NapoleaoBonaparte #HistoriaEmMapas #Geopolitica #LinhasDeFronteira #Waterloo #Austerlitz #HistoriaMilitar #MapasHistoricos #Historia\n",
+      "socialPack": null
+    },
+    {
       "id": "conquistas_gengis_khan",
       "title": "Conquistas de Gêngis Khan — O Maior Império Contíguo da História",
       "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox",
@@ -234,11 +297,11 @@
       "thumb16x9": null,
       "thumb9x16": null,
       "qaSheet": {
-        "name": "qa_segunda_guerra_mundial.png",
-        "url": "/output/qa_segunda_guerra_mundial.png",
-        "sizeBytes": 1905710,
-        "sizeLabel": "1.82 MB",
-        "mtime": 1796354265
+        "name": "qa_guerras_napoleonicas.png",
+        "url": "/output/qa_guerras_napoleonicas.png",
+        "sizeBytes": 1857226,
+        "sizeLabel": "1.77 MB",
+        "mtime": 1796483776
       },
       "portrait": {
         "name": "gustavus_portrait_cutout.png",
@@ -339,6 +402,13 @@
         "sizeBytes": 1453494,
         "sizeLabel": "1.39 MB",
         "mtime": 1796335604
+      },
+      {
+        "name": "napoleon_cutout.png",
+        "url": "/studio/assets/napoleon_cutout.png",
+        "sizeBytes": 1583047,
+        "sizeLabel": "1.51 MB",
+        "mtime": 1796482618
       }
     ],
     "maps": [
