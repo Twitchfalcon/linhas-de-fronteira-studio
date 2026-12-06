@@ -458,22 +458,22 @@
         </div>
         <div style="display:flex;gap:8px;align-items:center;margin-bottom:12px;">
           <div class="auto-field" style="margin:0;flex:1;">
-            <label>Horário diário (3 vídeos/dia)</label>
-            <input type="time" id="autoTimeInput" value="09:00" />
+            <label>Início produção (publica às 09:00)</label>
+            <input type="time" id="autoTimeInput" value="08:00" />
           </div>
           <button class="btn btn-primary" id="btnSaveAutoTime" style="margin-top:17px;">💾 Salvar Horário</button>
         </div>
         <div style="display:flex;flex-direction:column;gap:7px;font-size:12px;">
           <div style="display:flex;justify-content:space-between;align-items:center;">
-            <span>▶ YouTube Data API v3 (Linhas de Fronteira)</span>
+            <span>▶ YouTube API v3 (todos os 3 vídeos/dia)</span>
             <span class="pill pill-ok" id="ytApiBadge">Verificando...</span>
           </div>
           <div style="display:flex;justify-content:space-between;align-items:center;">
-            <span>♪ TikTok Studio (Navegador · # confirmados)</span>
+            <span>♪ TikTok Studio (apenas Grandes Guerras)</span>
             <span class="pill pill-ok">Validado</span>
           </div>
           <div style="display:flex;justify-content:space-between;align-items:center;">
-            <span>📷 Instagram @linhasdefronteira (Navegador)</span>
+            <span>📷 Instagram @linhasdefronteira (só Guerras)</span>
             <span class="pill pill-ok">Validado</span>
           </div>
         </div>
@@ -590,10 +590,10 @@
           • <em>Impérios:</em> <code>Como surgiu o [Império]</code>
         </div>
         <div>
-          <strong style="color:var(--yellow);">TikTok &amp; Instagram:</strong><br/>
+          <strong style="color:var(--yellow);">TikTok &amp; Instagram (por enquanto):</strong><br/>
+          • Publicar <strong>apenas vídeos de Grandes Guerras</strong><br/>
           • Sem campo de título separado (só descrição/legenda)<br/>
-          • Confirmação obrigatória de cada <code>#</code> clicando no último caractere + 1º popup<br/>
-          • Capa 9:16 aplicada automaticamente
+          • Confirmação obrigatória de cada <code>#</code> clicando no último caractere + 1º popup + capa 9:16
         </div>
         <div>
           <strong style="color:var(--yellow);">Integração no Chat:</strong><br/>
@@ -1453,7 +1453,10 @@
         if (row.date === today) tr.classList.add("is-today");
 
         const ytPreview = suggestYoutubeTitle(row.playlist, row.topic, "");
-        const promptCmd = `Use a skill war-history-vox-director para processar a pauta de ${row.date} (${row.playlist}): "${row.topic}". Produza o vídeo com duração livre e rigor histórico (se ainda não estiver pronto), salve em C:\\Users\\luizc\\Desktop\\Linhas de Fronteira, publique no YouTube (via youtube_upload.py na playlist "${row.playlist}" seguindo o padrão oficial de títulos), TikTok e Instagram (confirmando cada # no popup) e marque como [FEITO] em pautas.txt.`;
+        const pubTargets = row.playlist === "Grandes Guerras"
+          ? `publique no YouTube (via youtube_upload.py na playlist "${row.playlist}" seguindo o padrão oficial de títulos), TikTok e Instagram (confirmando cada # no popup)`
+          : `publique SOMENTE no YouTube (via youtube_upload.py na playlist "${row.playlist}" seguindo o padrão oficial de títulos; por enquanto TikTok e Instagram recebem apenas Grandes Guerras)`;
+        const promptCmd = `Use a skill war-history-vox-director para processar a pauta de ${row.date} (${row.playlist}): "${row.topic}". Produza o vídeo com duração livre e rigor histórico (se ainda não estiver pronto), salve em C:\\Users\\luizc\\Desktop\\Linhas de Fronteira, ${pubTargets} e marque como [FEITO] em pautas.txt.`;
 
         tr.innerHTML = `
           <td style="white-space:nowrap;">
