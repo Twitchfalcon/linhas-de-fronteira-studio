@@ -442,37 +442,13 @@
         "date": "03/12/2026",
         "playlist": "Grandes Guerras",
         "topic": "Conquistas de Gêngis Khan",
-        "status": "PRODUZIDO"
-      },
-      {
-        "date": "03/12/2026",
-        "playlist": "Curiosidades Geopolíticas",
-        "topic": "Por que a Rússia é tão grande?",
-        "status": "PENDENTE"
-      },
-      {
-        "date": "03/12/2026",
-        "playlist": "Impérios e Civilizações",
-        "topic": "Império Romano",
-        "status": "PENDENTE"
+        "status": "FEITO"
       },
       {
         "date": "04/12/2026",
         "playlist": "Grandes Guerras",
         "topic": "Guerras Napoleônicas",
-        "status": "PRODUZIDO"
-      },
-      {
-        "date": "04/12/2026",
-        "playlist": "Curiosidades Geopolíticas",
-        "topic": "A divisão da Alemanha",
-        "status": "PENDENTE"
-      },
-      {
-        "date": "04/12/2026",
-        "playlist": "Impérios e Civilizações",
-        "topic": "Império Mongol",
-        "status": "PENDENTE"
+        "status": "FEITO"
       },
       {
         "date": "05/12/2026",
@@ -483,13 +459,13 @@
       {
         "date": "05/12/2026",
         "playlist": "Curiosidades Geopolíticas",
-        "topic": "Por que existem duas Coreias?",
+        "topic": "Por que a Rússia é tão grande?",
         "status": "PENDENTE"
       },
       {
         "date": "05/12/2026",
         "playlist": "Impérios e Civilizações",
-        "topic": "Império Otomano",
+        "topic": "Império Romano",
         "status": "PENDENTE"
       },
       {
@@ -501,13 +477,13 @@
       {
         "date": "06/12/2026",
         "playlist": "Curiosidades Geopolíticas",
-        "topic": "A dissolução da União Soviética",
+        "topic": "A divisão da Alemanha",
         "status": "PENDENTE"
       },
       {
         "date": "06/12/2026",
         "playlist": "Impérios e Civilizações",
-        "topic": "Império Bizantino",
+        "topic": "Império Mongol",
         "status": "PENDENTE"
       },
       {
@@ -519,13 +495,13 @@
       {
         "date": "07/12/2026",
         "playlist": "Curiosidades Geopolíticas",
-        "topic": "Por que Portugal não faz parte da Espanha?",
+        "topic": "Por que existem duas Coreias?",
         "status": "PENDENTE"
       },
       {
         "date": "07/12/2026",
         "playlist": "Impérios e Civilizações",
-        "topic": "Império Britânico",
+        "topic": "Império Otomano",
         "status": "PENDENTE"
       },
       {
@@ -537,13 +513,13 @@
       {
         "date": "08/12/2026",
         "playlist": "Curiosidades Geopolíticas",
-        "topic": "A fragmentação da Iugoslávia",
+        "topic": "A dissolução da União Soviética",
         "status": "PENDENTE"
       },
       {
         "date": "08/12/2026",
         "playlist": "Impérios e Civilizações",
-        "topic": "Império Português",
+        "topic": "Império Bizantino",
         "status": "PENDENTE"
       },
       {
@@ -555,13 +531,13 @@
       {
         "date": "09/12/2026",
         "playlist": "Curiosidades Geopolíticas",
-        "topic": "Por que a Groenlândia pertence ao Reino da Dinamarca?",
+        "topic": "Por que Portugal não faz parte da Espanha?",
         "status": "PENDENTE"
       },
       {
         "date": "09/12/2026",
         "playlist": "Impérios e Civilizações",
-        "topic": "Império Espanhol",
+        "topic": "Império Britânico",
         "status": "PENDENTE"
       },
       {
@@ -573,13 +549,13 @@
       {
         "date": "10/12/2026",
         "playlist": "Curiosidades Geopolíticas",
-        "topic": "A divisão da Coreia",
+        "topic": "A fragmentação da Iugoslávia",
         "status": "PENDENTE"
       },
       {
         "date": "10/12/2026",
         "playlist": "Impérios e Civilizações",
-        "topic": "Império Persa",
+        "topic": "Império Português",
         "status": "PENDENTE"
       },
       {
@@ -591,13 +567,13 @@
       {
         "date": "11/12/2026",
         "playlist": "Curiosidades Geopolíticas",
-        "topic": "Por que o Alasca pertence aos EUA?",
+        "topic": "Por que a Groenlândia pertence ao Reino da Dinamarca?",
         "status": "PENDENTE"
       },
       {
         "date": "11/12/2026",
         "playlist": "Impérios e Civilizações",
-        "topic": "Império Japonês",
+        "topic": "Império Espanhol",
         "status": "PENDENTE"
       },
       {
@@ -609,13 +585,13 @@
       {
         "date": "12/12/2026",
         "playlist": "Curiosidades Geopolíticas",
-        "topic": "A criação do Estado de Israel",
+        "topic": "A divisão da Coreia",
         "status": "PENDENTE"
       },
       {
         "date": "12/12/2026",
         "playlist": "Impérios e Civilizações",
-        "topic": "Sacro Império Romano-Germânico",
+        "topic": "Império Persa",
         "status": "PENDENTE"
       },
       {
@@ -627,13 +603,13 @@
       {
         "date": "13/12/2026",
         "playlist": "Curiosidades Geopolíticas",
-        "topic": "Por que a África possui fronteiras tão retas?",
+        "topic": "Por que o Alasca pertence aos EUA?",
         "status": "PENDENTE"
       },
       {
         "date": "13/12/2026",
         "playlist": "Impérios e Civilizações",
-        "topic": "Império Russo",
+        "topic": "Império Japonês",
         "status": "PENDENTE"
       },
       {
@@ -645,13 +621,13 @@
       {
         "date": "14/12/2026",
         "playlist": "Curiosidades Geopolíticas",
-        "topic": "A divisão da Índia e do Paquistão",
+        "topic": "A criação do Estado de Israel",
         "status": "PENDENTE"
       },
       {
         "date": "14/12/2026",
         "playlist": "Impérios e Civilizações",
-        "topic": "Império Asteca",
+        "topic": "Sacro Império Romano-Germânico",
         "status": "PENDENTE"
       },
       {
@@ -663,13 +639,13 @@
       {
         "date": "15/12/2026",
         "playlist": "Curiosidades Geopolíticas",
-        "topic": "Por que a Bolívia perdeu seu acesso ao mar?",
+        "topic": "Por que a África possui fronteiras tão retas?",
         "status": "PENDENTE"
       },
       {
         "date": "15/12/2026",
         "playlist": "Impérios e Civilizações",
-        "topic": "Império Inca",
+        "topic": "Império Russo",
         "status": "PENDENTE"
       },
       {
@@ -681,13 +657,13 @@
       {
         "date": "16/12/2026",
         "playlist": "Curiosidades Geopolíticas",
-        "topic": "O Tratado de Tordesilhas",
+        "topic": "A divisão da Índia e do Paquistão",
         "status": "PENDENTE"
       },
       {
         "date": "16/12/2026",
         "playlist": "Impérios e Civilizações",
-        "topic": "Império do Mali",
+        "topic": "Império Asteca",
         "status": "PENDENTE"
       },
       {
@@ -699,13 +675,13 @@
       {
         "date": "17/12/2026",
         "playlist": "Curiosidades Geopolíticas",
-        "topic": "Por que a Rússia possui um território separado na Europa?",
+        "topic": "Por que a Bolívia perdeu seu acesso ao mar?",
         "status": "PENDENTE"
       },
       {
         "date": "17/12/2026",
         "playlist": "Impérios e Civilizações",
-        "topic": "Império Carolíngio",
+        "topic": "Império Inca",
         "status": "PENDENTE"
       },
       {
@@ -717,13 +693,13 @@
       {
         "date": "18/12/2026",
         "playlist": "Curiosidades Geopolíticas",
-        "topic": "A partilha da África",
+        "topic": "O Tratado de Tordesilhas",
         "status": "PENDENTE"
       },
       {
         "date": "18/12/2026",
         "playlist": "Impérios e Civilizações",
-        "topic": "Império Macedônico",
+        "topic": "Império do Mali",
         "status": "PENDENTE"
       },
       {
@@ -735,13 +711,13 @@
       {
         "date": "19/12/2026",
         "playlist": "Curiosidades Geopolíticas",
-        "topic": "Por que a Turquia está em dois continentes?",
+        "topic": "Por que a Rússia possui um território separado na Europa?",
         "status": "PENDENTE"
       },
       {
         "date": "19/12/2026",
         "playlist": "Impérios e Civilizações",
-        "topic": "Império Assírio",
+        "topic": "Império Carolíngio",
         "status": "PENDENTE"
       },
       {
@@ -753,13 +729,13 @@
       {
         "date": "20/12/2026",
         "playlist": "Curiosidades Geopolíticas",
-        "topic": "A expansão territorial do Brasil",
+        "topic": "A partilha da África",
         "status": "PENDENTE"
       },
       {
         "date": "20/12/2026",
         "playlist": "Impérios e Civilizações",
-        "topic": "Império Babilônico",
+        "topic": "Império Macedônico",
         "status": "PENDENTE"
       },
       {
@@ -771,13 +747,13 @@
       {
         "date": "21/12/2026",
         "playlist": "Curiosidades Geopolíticas",
-        "topic": "Por que a Suíça mantém sua neutralidade?",
+        "topic": "Por que a Turquia está em dois continentes?",
         "status": "PENDENTE"
       },
       {
         "date": "21/12/2026",
         "playlist": "Impérios e Civilizações",
-        "topic": "Império Egípcio",
+        "topic": "Império Assírio",
         "status": "PENDENTE"
       },
       {
@@ -789,13 +765,13 @@
       {
         "date": "22/12/2026",
         "playlist": "Curiosidades Geopolíticas",
-        "topic": "A expansão territorial dos Estados Unidos",
+        "topic": "A expansão territorial do Brasil",
         "status": "PENDENTE"
       },
       {
         "date": "22/12/2026",
         "playlist": "Impérios e Civilizações",
-        "topic": "Império Cartaginês",
+        "topic": "Império Babilônico",
         "status": "PENDENTE"
       },
       {
@@ -807,13 +783,13 @@
       {
         "date": "23/12/2026",
         "playlist": "Curiosidades Geopolíticas",
-        "topic": "Por que existem tantos países no Caribe?",
+        "topic": "Por que a Suíça mantém sua neutralidade?",
         "status": "PENDENTE"
       },
       {
         "date": "23/12/2026",
         "playlist": "Impérios e Civilizações",
-        "topic": "Império Sueco",
+        "topic": "Império Egípcio",
         "status": "PENDENTE"
       },
       {
@@ -825,13 +801,13 @@
       {
         "date": "24/12/2026",
         "playlist": "Curiosidades Geopolíticas",
-        "topic": "A compra do Alasca",
+        "topic": "A expansão territorial dos Estados Unidos",
         "status": "PENDENTE"
       },
       {
         "date": "24/12/2026",
         "playlist": "Impérios e Civilizações",
-        "topic": "Império Holandês",
+        "topic": "Império Cartaginês",
         "status": "PENDENTE"
       },
       {
@@ -843,13 +819,13 @@
       {
         "date": "25/12/2026",
         "playlist": "Curiosidades Geopolíticas",
-        "topic": "Por que o Canal do Panamá é tão importante?",
+        "topic": "Por que existem tantos países no Caribe?",
         "status": "PENDENTE"
       },
       {
         "date": "25/12/2026",
         "playlist": "Impérios e Civilizações",
-        "topic": "Império Colonial Francês",
+        "topic": "Império Sueco",
         "status": "PENDENTE"
       },
       {
@@ -861,13 +837,13 @@
       {
         "date": "26/12/2026",
         "playlist": "Curiosidades Geopolíticas",
-        "topic": "A queda do Muro de Berlim",
+        "topic": "A compra do Alasca",
         "status": "PENDENTE"
       },
       {
         "date": "26/12/2026",
         "playlist": "Impérios e Civilizações",
-        "topic": "Império Austro-Húngaro",
+        "topic": "Império Holandês",
         "status": "PENDENTE"
       },
       {
@@ -879,13 +855,13 @@
       {
         "date": "27/12/2026",
         "playlist": "Curiosidades Geopolíticas",
-        "topic": "Por que o Estreito de Ormuz é estratégico?",
+        "topic": "Por que o Canal do Panamá é tão importante?",
         "status": "PENDENTE"
       },
       {
         "date": "27/12/2026",
         "playlist": "Impérios e Civilizações",
-        "topic": "Império Alemão",
+        "topic": "Império Colonial Francês",
         "status": "PENDENTE"
       },
       {
@@ -897,13 +873,13 @@
       {
         "date": "28/12/2026",
         "playlist": "Curiosidades Geopolíticas",
-        "topic": "Taiwan e a disputa com a China",
+        "topic": "A queda do Muro de Berlim",
         "status": "PENDENTE"
       },
       {
         "date": "28/12/2026",
         "playlist": "Impérios e Civilizações",
-        "topic": "Império Mogol",
+        "topic": "Império Austro-Húngaro",
         "status": "PENDENTE"
       },
       {
@@ -915,13 +891,13 @@
       {
         "date": "29/12/2026",
         "playlist": "Curiosidades Geopolíticas",
-        "topic": "Por que a Antártida não pertence a um único país?",
+        "topic": "Por que o Estreito de Ormuz é estratégico?",
         "status": "PENDENTE"
       },
       {
         "date": "29/12/2026",
         "playlist": "Impérios e Civilizações",
-        "topic": "Império Khmer",
+        "topic": "Império Alemão",
         "status": "PENDENTE"
       },
       {
@@ -933,13 +909,13 @@
       {
         "date": "30/12/2026",
         "playlist": "Curiosidades Geopolíticas",
-        "topic": "A formação da União Europeia",
+        "topic": "Taiwan e a disputa com a China",
         "status": "PENDENTE"
       },
       {
         "date": "30/12/2026",
         "playlist": "Impérios e Civilizações",
-        "topic": "Império Etíope",
+        "topic": "Império Mogol",
         "status": "PENDENTE"
       },
       {
@@ -951,13 +927,13 @@
       {
         "date": "31/12/2026",
         "playlist": "Curiosidades Geopolíticas",
-        "topic": "Por que o Brasil não fala espanhol?",
+        "topic": "Por que a Antártida não pertence a um único país?",
         "status": "PENDENTE"
       },
       {
         "date": "31/12/2026",
         "playlist": "Impérios e Civilizações",
-        "topic": "Império do Brasil",
+        "topic": "Império Khmer",
         "status": "PENDENTE"
       },
       {
@@ -969,11 +945,47 @@
       {
         "date": "01/01/2027",
         "playlist": "Curiosidades Geopolíticas",
-        "topic": "A expansão da OTAN",
+        "topic": "A formação da União Europeia",
         "status": "PENDENTE"
       },
       {
         "date": "01/01/2027",
+        "playlist": "Impérios e Civilizações",
+        "topic": "Império Etíope",
+        "status": "PENDENTE"
+      },
+      {
+        "date": "02/01/2027",
+        "playlist": "Grandes Guerras",
+        "topic": "Guerra Civil Russa",
+        "status": "PENDENTE"
+      },
+      {
+        "date": "02/01/2027",
+        "playlist": "Curiosidades Geopolíticas",
+        "topic": "Por que o Brasil não fala espanhol?",
+        "status": "PENDENTE"
+      },
+      {
+        "date": "02/01/2027",
+        "playlist": "Impérios e Civilizações",
+        "topic": "Império do Brasil",
+        "status": "PENDENTE"
+      },
+      {
+        "date": "03/01/2027",
+        "playlist": "Grandes Guerras",
+        "topic": "Guerra Soviético-Afegã",
+        "status": "PENDENTE"
+      },
+      {
+        "date": "03/01/2027",
+        "playlist": "Curiosidades Geopolíticas",
+        "topic": "A expansão da OTAN",
+        "status": "PENDENTE"
+      },
+      {
+        "date": "03/01/2027",
         "playlist": "Impérios e Civilizações",
         "topic": "Império Songhai",
         "status": "PENDENTE"
@@ -984,13 +996,13 @@
         "date": "EXTRAS",
         "playlist": "Grandes Guerras",
         "topic": "Primeira Guerra Mundial",
-        "status": "PRODUZIDO"
+        "status": "FEITO"
       },
       {
         "date": "EXTRAS",
         "playlist": "Grandes Guerras",
         "topic": "Segunda Guerra Mundial",
-        "status": "PRODUZIDO"
+        "status": "FEITO"
       }
     ]
   },

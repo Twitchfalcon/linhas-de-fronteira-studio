@@ -346,6 +346,21 @@
     .cal-topic-input:hover, .cal-topic-input:focus {
       background: #100f0d; border-color: #4a4337; outline: none;
     }
+    .cal-date-input {
+      width: 102px; background: #100f0d; color: var(--paper);
+      border: 1px solid #36322b; border-radius: 5px; padding: 4px 7px;
+      font-family: "JetBrains Mono", monospace; font-size: 11.5px; font-weight: 700;
+    }
+    .cal-date-input:focus { border-color: var(--yellow); outline: none; }
+    .cal-playlist-select {
+      background: #100f0d; color: var(--paper); border: 1px solid #443e34;
+      border-radius: 5px; padding: 4px 7px; font-family: "JetBrains Mono", monospace;
+      font-size: 11px; font-weight: 700; cursor: pointer; max-width: 196px;
+    }
+    .cal-playlist-select.pl-guerras { border-color: rgba(198, 40, 40, 0.65); color: #feb2b2; background: rgba(198, 40, 40, 0.14); }
+    .cal-playlist-select.pl-geo { border-color: rgba(66, 153, 225, 0.65); color: #90cdf4; background: rgba(66, 153, 225, 0.14); }
+    .cal-playlist-select.pl-imperios { border-color: rgba(159, 122, 234, 0.65); color: #d6bcfa; background: rgba(159, 122, 234, 0.14); }
+    .cal-playlist-select option { background: #141210; color: var(--paper); }
     .cal-status-select {
       background: #100f0d; color: var(--text); border: 1px solid #443e34;
       border-radius: 5px; padding: 4px 8px; font-family: "JetBrains Mono", monospace;
@@ -502,14 +517,16 @@
       </div>
     </div>
 
-    <!-- Tabela de 90 Pautas -->
+    <!-- Tabela de Pautas -->
     <div class="box" style="margin-bottom:18px;">
       <div class="box-head">
-        <h3>📋 Calendário Editorial Interativo (90 Vídeos · pautas.txt)</h3>
+        <h3>📋 Calendário Editorial Interativo (Editável · pautas.txt)</h3>
         <div style="display:flex;gap:8px;flex-wrap:wrap;">
           <button class="btn" id="btnCalToday">📅 Filtrar Hoje</button>
           <button class="btn" id="btnCalClear">Mostrar Todos</button>
-          <button class="btn btn-primary" id="btnCalSaveAll">💾 Salvar Alterações em pautas.txt</button>
+          <button class="btn" id="btnCalSort" title="Ordenar cronologicamente por data e playlist">↕ Ordenar por Data</button>
+          <button class="btn" id="btnCalDownload" title="Baixar pautas.txt atualizado">⬇ Baixar pautas.txt</button>
+          <button class="btn btn-primary" id="btnCalSaveAll">💾 Salvar Alterações</button>
         </div>
       </div>
 
@@ -547,12 +564,12 @@
         <table class="cal-table">
           <thead>
             <tr>
-              <th style="width:105px;">Data</th>
-              <th style="width:195px;">Playlist</th>
+              <th style="width:140px;">Data (editável)</th>
+              <th style="width:205px;">Playlist (editável)</th>
               <th>Tema (editável)</th>
-              <th style="width:260px;">Título YouTube (Padrão)</th>
-              <th style="width:135px;">Status</th>
-              <th style="width:155px;">Ações</th>
+              <th style="width:240px;">Título YouTube (Padrão)</th>
+              <th style="width:130px;">Status</th>
+              <th style="width:145px;">Ações</th>
             </tr>
           </thead>
           <tbody id="calTableBody"></tbody>
@@ -958,7 +975,16 @@
       // Populate Quick YouTube Upload episode selector & calendar fallback
       populateYtQuickSelect(cat.episodes);
       if (!IS_LOCAL_API && cat.calendar && cat.calendar.items) {
-        CALENDAR_ITEMS = cat.calendar.items;
+        const calSig = JSON.stringify(cat.calendar.items.map((x) => `${x.date}|${x.playlist}|${x.topic}`));
+        const savedSig = localStorage.getItem("ldf_calendar_base_sig");
+        const savedLocal = localStorage.getItem("ldf_calendar_items");
+        if (savedLocal && savedSig === calSig) {
+          try { CALENDAR_ITEMS = JSON.parse(savedLocal); } catch { CALENDAR_ITEMS = cat.calendar.items; }
+        } else {
+          CALENDAR_ITEMS = cat.calendar.items;
+          localStorage.setItem("ldf_calendar_base_sig", calSig);
+          localStorage.removeItem("ldf_calendar_items");
+        }
         CALENDAR_EXTRAS = cat.calendar.extras || [];
         renderCalendarTable();
       }
@@ -1314,11 +1340,53 @@
       return `${t} (Ano-Ano)`;
     }
 
-    function playlistBadgeClass(pl) {
-      if (pl === "Grandes Guerras") return "pill-red";
-      if (pl === "Curiosidades Geopolíticas") return "pill-blue";
-      if (pl === "Impérios e Civilizações") return "pill-purple";
+    function playlistSelectClass(pl) {
+      if (pl === "Grandes Guerras") return "pl-guerras";
+      if (pl === "Curiosidades Geopolíticas") return "pl-geo";
+      if (pl === "Impérios e Civilizações") return "pl-imperios";
       return "";
+    }
+
+    function parseBrDateKey(d) {
+      const m = String(d || "").trim().match(/^(\d{2})\/(\d{2})\/(\d{4})$/);
+      if (!m) return "99999999";
+      return `${m[3]}${m[2]}${m[1]}`;
+    }
+
+    function playlistSortOrder(pl) {
+      if (pl === "Grandes Guerras") return 0;
+      if (pl === "Curiosidades Geopolíticas") return 1;
+      if (pl === "Impérios e Civilizações") return 2;
+      return 3;
+    }
+
+    function formatPautasTxt(items, extras) {
+      const lines = [
+        "====================================================================================================",
+        "CALENDÁRIO DE CONTEÚDO — LINHAS DE FRONTEIRA",
+        "Horário: 09:00 (horário de Brasília) | Duração: Livre (rigor histórico e fechamento completo, até 180s)",
+        "====================================================================================================",
+        "",
+        "LEGENDA DE STATUS:",
+        "  [PENDENTE]  -> Ainda não produzido nem publicado",
+        "  [PRODUZIDO] -> Vídeo já pronto no estúdio/Desktop (pular produção e apenas publicar)",
+        "  [FEITO]     -> Produzido, salvo no Desktop e publicado no YouTube, TikTok e Instagram",
+        "",
+        "VÍDEOS EXTRAS JÁ CONCLUÍDOS (FORA DO CALENDÁRIO DIÁRIO):",
+      ];
+      for (const ex of (extras || [])) {
+        lines.push(`  ${"EXTRAS".padEnd(10)} | ${(ex.playlist || "Grandes Guerras").padEnd(25)} | ${(ex.topic || "").padEnd(56)} | [${ex.status || "FEITO"}]`);
+      }
+      lines.push("", "----------------------------------------------------------------------------------------------------");
+      lines.push(`${"DATA".padEnd(10)} | ${"PLAYLIST".padEnd(25)} | ${"TEMA".padEnd(56)} | STATUS`);
+      lines.push("----------------------------------------------------------------------------------------------------");
+      let prev = null;
+      for (const r of items) {
+        if (prev !== null && r.date !== prev) lines.push("");
+        lines.push(`${String(r.date || "").padEnd(10)} | ${String(r.playlist || "").padEnd(25)} | ${String(r.topic || "").padEnd(56)} | [${r.status || "PENDENTE"}]`);
+        prev = r.date;
+      }
+      return lines.join("\n") + "\n";
     }
 
     function populateYtQuickSelect(episodes) {
@@ -1388,10 +1456,17 @@
         const promptCmd = `Use a skill war-history-vox-director para processar a pauta de ${row.date} (${row.playlist}): "${row.topic}". Produza o vídeo com duração livre e rigor histórico (se ainda não estiver pronto), salve em C:\\Users\\luizc\\Desktop\\Linhas de Fronteira, publique no YouTube (via youtube_upload.py na playlist "${row.playlist}" seguindo o padrão oficial de títulos), TikTok e Instagram (confirmando cada # no popup) e marque como [FEITO] em pautas.txt.`;
 
         tr.innerHTML = `
-          <td style="font-family:'JetBrains Mono',monospace;font-weight:700;white-space:nowrap;">
-            ${row.date}${row.date === today ? ' <span class="pill pill-yellow">HOJE</span>' : ""}
+          <td style="white-space:nowrap;">
+            <input class="cal-date-input" data-idx="${idx}" value="${String(row.date || "").replace(/"/g, "&quot;")}" placeholder="DD/MM/AAAA" maxlength="10" />
+            ${row.date === today ? '<span class="pill pill-yellow" style="margin-left:3px;">HOJE</span>' : ""}
           </td>
-          <td><span class="pill ${playlistBadgeClass(row.playlist)}">${row.playlist}</span></td>
+          <td>
+            <select class="cal-playlist-select ${playlistSelectClass(row.playlist)}" data-idx="${idx}">
+              <option value="Grandes Guerras" ${row.playlist === "Grandes Guerras" ? "selected" : ""}>Grandes Guerras</option>
+              <option value="Curiosidades Geopolíticas" ${row.playlist === "Curiosidades Geopolíticas" ? "selected" : ""}>Curiosidades Geopolíticas</option>
+              <option value="Impérios e Civilizações" ${row.playlist === "Impérios e Civilizações" ? "selected" : ""}>Impérios e Civilizações</option>
+            </select>
+          </td>
           <td><input class="cal-topic-input" data-idx="${idx}" value="${row.topic.replace(/"/g, "&quot;")}" /></td>
           <td style="font-size:11.5px;color:var(--muted);">${ytPreview.replace(/</g, "&lt;")}</td>
           <td>
@@ -1411,6 +1486,22 @@
         });
         tr.querySelector(`[data-del-row="${idx}"]`).addEventListener("click", () => {
           CALENDAR_ITEMS.splice(idx, 1);
+          renderCalendarTable();
+          saveCalendarToDisk(true);
+        });
+        tr.querySelector(".cal-date-input").addEventListener("change", (e) => {
+          const val = e.target.value.trim();
+          if (!/^\d{2}\/\d{2}\/\d{4}$/.test(val)) {
+            showToast("Use o formato DD/MM/AAAA (ex.: 06/12/2026).");
+            e.target.value = CALENDAR_ITEMS[idx].date;
+            return;
+          }
+          CALENDAR_ITEMS[idx].date = val;
+          renderCalendarTable();
+          saveCalendarToDisk(true);
+        });
+        tr.querySelector(".cal-playlist-select").addEventListener("change", (e) => {
+          CALENDAR_ITEMS[idx].playlist = e.target.value;
           renderCalendarTable();
           saveCalendarToDisk(true);
         });
@@ -1460,8 +1551,9 @@
     }
 
     async function saveCalendarToDisk(silent) {
+      localStorage.setItem("ldf_calendar_items", JSON.stringify(CALENDAR_ITEMS));
       if (!IS_LOCAL_API) {
-        showToast("Edição do arquivo pautas.txt disponível no modo local (abrir_studio.bat).");
+        showToast(silent ? "Alteração salva neste navegador! (Use 'Baixar pautas.txt' ou abra no modo local para gravar no PC)" : "Salvo neste navegador! Clique em ⬇ Baixar pautas.txt se quiser atualizar o arquivo no PC.");
         return;
       }
       const resp = await fetch("/api/calendar/save", {
@@ -1476,6 +1568,28 @@
         showToast("Erro ao salvar pautas.txt: " + (data.error || ""));
       }
     }
+
+    document.getElementById("btnCalSort").addEventListener("click", () => {
+      CALENDAR_ITEMS.sort((a, b) => {
+        const dk = parseBrDateKey(a.date).localeCompare(parseBrDateKey(b.date));
+        if (dk !== 0) return dk;
+        return playlistSortOrder(a.playlist) - playlistSortOrder(b.playlist);
+      });
+      renderCalendarTable();
+      saveCalendarToDisk(true);
+      showToast("Calendário ordenado por data e playlist!");
+    });
+
+    document.getElementById("btnCalDownload").addEventListener("click", () => {
+      const txt = formatPautasTxt(CALENDAR_ITEMS, CALENDAR_EXTRAS);
+      const blob = new Blob([txt], { type: "text/plain;charset=utf-8" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = "pautas.txt";
+      a.click();
+      URL.revokeObjectURL(a.href);
+      showToast("pautas.txt baixado!");
+    });
 
     document.getElementById("calSearch").addEventListener("input", renderCalendarTable);
     document.getElementById("calFilterPlaylist").addEventListener("change", renderCalendarTable);
