@@ -20,6 +20,195 @@
   },
   "episodes": [
     {
+      "id": "imperio_romano",
+      "title": "Como surgiu o Império Romano",
+      "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox",
+      "duration": 102.82,
+      "hasSubtitles": true,
+      "narrationText": "Segundo a tradição, em 753 antes de Cristo, Roma nasceu como uma pequena aldeia às margens do Rio Tibre, na Península Itálica. Por séculos, ninguém imaginava que aquela cidade governaria todo o Mediterrâneo. Após derrotar Cartago e conquistar a Grécia, a República Romana entrou em guerras civis sangrentas. Em 27 antes de Cristo, Otaviano venceu seus rivais, recebeu o título de Augusto e transformou a república no Império Romano. Com legiões disciplinadas e uma rede monumental de estradas, Roma anexou a Península Ibérica, a Gália, a Grécia e o Egito, transformando o Mar Mediterrâneo em um lago romano: o Mare Nostrum. Durante a Pax Romana, o império viveu dois séculos de expansão comercial, leis escritas e grandes obras urbanas. Em 117 depois de Cristo, sob o imperador Trajano, Roma atingiu sua extensão máxima: da Britânia até a Mesopotâmia. Mas um território tão vasto tornou-se difícil de governar e defender. Em 395, o império dividiu-se definitivamente em Ocidente e Oriente, enfrentando crises econômicas e pressões nas fronteiras. No auge, o Império Romano reuniu cerca de sessenta milhões de habitantes em cinco milhões de quilômetros quadrados, espalhando o latim, o direito romano e a engenharia por toda a Europa. Em 476 depois de Cristo, o Império Romano do Ocidente caiu, enquanto o Oriente sobreviveu por mais mil anos como Império Bizantino. Assim, uma pequena aldeia no Tibre se transformou no alicerce da civilização ocidental.",
+      "yearRange": "753 a.C.–476",
+      "projectFile": "projects/imperio_romano.json",
+      "projectUrl": "/studio/projects/imperio_romano.json",
+      "editorUrl": "/studio/index.html?project=projects/imperio_romano.json",
+      "mp4": {
+        "name": "imperio_romano_9x16.mp4",
+        "url": "/output/imperio_romano_9x16.mp4",
+        "sizeBytes": 64032416,
+        "sizeLabel": "61.07 MB",
+        "mtime": 1796557472
+      },
+      "thumb16x9": {
+        "name": "imperio_romano_thumb_16x9.png",
+        "url": "/output/imperio_romano_thumb_16x9.png",
+        "sizeBytes": 1440817,
+        "sizeLabel": "1.37 MB",
+        "mtime": 1796555568
+      },
+      "thumb9x16": {
+        "name": "imperio_romano_thumb_9x16.png",
+        "url": "/output/imperio_romano_thumb_9x16.png",
+        "sizeBytes": 3049656,
+        "sizeLabel": "2.91 MB",
+        "mtime": 1796555566
+      },
+      "qaSheet": {
+        "name": "qa_imperio_romano.png",
+        "url": "/output/qa_imperio_romano.png",
+        "sizeBytes": 1883503,
+        "sizeLabel": "1.80 MB",
+        "mtime": 1796557359
+      },
+      "portrait": {
+        "name": "augusto_cutout.png",
+        "url": "/studio/assets/augusto_cutout.png",
+        "sizeBytes": 1385865,
+        "sizeLabel": "1.32 MB",
+        "mtime": 1796554989
+      },
+      "audioMix": {
+        "name": "imperio_romano_mix.mp3",
+        "url": "/studio/assets/audio/imperio_romano_mix.mp3",
+        "sizeBytes": 2469356,
+        "sizeLabel": "2.35 MB",
+        "mtime": 1796555272
+      },
+      "descriptionFile": {
+        "name": "imperio_romano_youtube_descricao.txt",
+        "url": "/output/imperio_romano_youtube_descricao.txt",
+        "sizeBytes": 1869,
+        "sizeLabel": "2 KB",
+        "mtime": 1796555134
+      },
+      "descriptionText": "TÍTULOS SUGERIDOS:\n1. Como surgiu o Império Romano\n2. De Aldeia no Tibre a Dona do Mediterrâneo: A Ascensão do Império Romano\n3. Como Roma Se Tornou Um Império | Da República à Pax Romana em Mapas\n\n====================================================================\nDESCRIÇÃO BASE:\n====================================================================\n\nSegundo a tradição, Roma nasceu em 753 a.C. como uma pequena aldeia às margens do Rio Tibre. Séculos depois, governava todo o Mar Mediterrâneo e moldava as leis, as línguas e as cidades de grande parte da Europa, do Norte da África e do Oriente Médio.\n\nMas como essa transição aconteceu? Neste episódio do Linhas de Fronteira, você acompanha em mapas reais o caminho que transformou a República Romana em crise no maior império da Antiguidade Clássica.\n\nVeja os pontos decisivos explicados no mapa:\n• As origens de Roma na Península Itálica e a derrota de rivais como Cartago durante a República;\n• A virada de 27 a.C., quando Otaviano venceu as guerras civis, assumiu o título de Augusto e inaugurou o Império Romano;\n• O domínio do Mare Nostrum, integrando Hispânia, Gália, Grécia e Egito por legiões e uma rede monumental de estradas;\n• O auge territorial sob o imperador Trajano em 117 d.C., estendendo-se da Britânia à Mesopotâmia durante a Pax Romana;\n• A divisão definitiva em Ocidente e Oriente (395 d.C.), a queda de Roma em 476 d.C. e a continuidade do Império Bizantino por mais mil anos.\n\nSe você gosta de entender impérios, civilizações e fronteiras através de mapas claros e diretos, inscreva-se no Linhas de Fronteira e comente qual civilização antiga você quer ver no próximo episódio!\n\n#ImperioRomano #HistoriaDeRoma #ImperiosECivilizacoes #HistoriaEmMapas #LinhasDeFronteira #RomaAntiga #PaxRomana #MapasHistoricos #Geopolitica #Historia\n",
+      "socialPack": null
+    },
+    {
+      "id": "por_que_a_russia_e_tao_grande",
+      "title": "Por que a Rússia é tão grande?",
+      "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox",
+      "duration": 98.51,
+      "hasSubtitles": true,
+      "narrationText": "No final do século quinze, a Rússia ainda não era uma potência continental. Tudo começou no pequeno Principado de Moscou, cercado por planícies abertas e sem barreiras naturais para protegê-lo de invasões. Para sobreviver em um território vulnerável, os governantes russos adotaram uma estratégia simples: avançar até encontrar mares, rios e montanhas defensáveis. Com o czar Ivan, o Terrível, Moscou tornou-se um império em marcha. Em 1552, Ivan conquistou o Canato de Cazã e abriu o caminho pelo Rio Volga até o Mar Cáspio. Pela primeira vez, o Estado russo ultrapassava os Montes Urais. A partir de 1581, cossacos impulsionados pelo comércio de peles cruzaram a Sibéria enfrentando pouca resistência organizada. Em menos de sessenta anos, exploradores russos alcançaram o Oceano Pacífico em 1639. Nos séculos seguintes, Pedro, o Grande abriu saída para o Mar Báltico, enquanto Catarina, a Grande e os czares seguintes avançaram sobre o Mar Negro, o Cáucaso e a Ásia Central. Mesmo após o fim da União Soviética em 1991, a Rússia ainda cobre dezessete milhões de quilômetros quadrados, onze fusos horários e quase um oitavo de toda a terra habitável. Assim, a Rússia é gigante por uma soma histórica: o medo de invasões nas planícies europeias, a corrida pelas peles na Sibéria e a busca permanente por portos estratégicos — fatores que transformaram um pequeno principado no maior país do planeta.",
+      "yearRange": "1480–1991",
+      "projectFile": "projects/por_que_a_russia_e_tao_grande.json",
+      "projectUrl": "/studio/projects/por_que_a_russia_e_tao_grande.json",
+      "editorUrl": "/studio/index.html?project=projects/por_que_a_russia_e_tao_grande.json",
+      "mp4": {
+        "name": "por_que_a_russia_e_tao_grande_9x16.mp4",
+        "url": "/output/por_que_a_russia_e_tao_grande_9x16.mp4",
+        "sizeBytes": 64054713,
+        "sizeLabel": "61.09 MB",
+        "mtime": 1796557499
+      },
+      "thumb16x9": {
+        "name": "por_que_a_russia_e_tao_grande_thumb_16x9.png",
+        "url": "/output/por_que_a_russia_e_tao_grande_thumb_16x9.png",
+        "sizeBytes": 1562890,
+        "sizeLabel": "1.49 MB",
+        "mtime": 1796555574
+      },
+      "thumb9x16": {
+        "name": "por_que_a_russia_e_tao_grande_thumb_9x16.png",
+        "url": "/output/por_que_a_russia_e_tao_grande_thumb_9x16.png",
+        "sizeBytes": 3242274,
+        "sizeLabel": "3.09 MB",
+        "mtime": 1796555572
+      },
+      "qaSheet": {
+        "name": "qa_por_que_a_russia_e_tao_grande.png",
+        "url": "/output/qa_por_que_a_russia_e_tao_grande.png",
+        "sizeBytes": 1771972,
+        "sizeLabel": "1.69 MB",
+        "mtime": 1796556760
+      },
+      "portrait": {
+        "name": "ivan_terrivel_cutout.png",
+        "url": "/studio/assets/ivan_terrivel_cutout.png",
+        "sizeBytes": 1785755,
+        "sizeLabel": "1.70 MB",
+        "mtime": 1796555077
+      },
+      "audioMix": {
+        "name": "russia_mix.mp3",
+        "url": "/studio/assets/audio/russia_mix.mp3",
+        "sizeBytes": 2365676,
+        "sizeLabel": "2.26 MB",
+        "mtime": 1796555262
+      },
+      "descriptionFile": {
+        "name": "por_que_a_russia_e_tao_grande_youtube_descricao.txt",
+        "url": "/output/por_que_a_russia_e_tao_grande_youtube_descricao.txt",
+        "sizeBytes": 1950,
+        "sizeLabel": "2 KB",
+        "mtime": 1796555134
+      },
+      "descriptionText": "TÍTULOS SUGERIDOS:\n1. Por que a Rússia é tão grande?\n2. Como Moscou Se Tornou o Maior País do Mundo em Mapas (1480–Hoje)\n3. O Segredo Geopolítico Por Trás do Tamanho da Rússia\n\n====================================================================\nDESCRIÇÃO BASE:\n====================================================================\n\nCom mais de 17 milhões de quilômetros quadrados e 11 fusos horários, a Rússia ocupa quase um oitavo de toda a terra habitável do planeta. Mas no século XV, tudo começou em um pequeno estado vulnerável cercado por planícies abertas: o Principado de Moscou.\n\nPara sobreviver sem montanhas ou desertos que protegessem suas fronteiras a oeste e ao sul, os governantes russos adotaram uma lógica geopolítica de expansão contínua em busca de barreiras naturais defensáveis e acesso a mares navegáveis.\n\nNeste episódio do Linhas de Fronteira, você acompanha no mapa como essa transformação aconteceu:\n• A fragilidade inicial da Moscóvia na Planície Russa e o início da expansão após 1480;\n• A conquista de Cazã e Astracã sob Ivan, o Terrível (1552–1556), dominando o Rio Volga e superando os Montes Urais;\n• A travessia fulminante da Sibéria por cossacos impulsionados pelo comércio de peles (1581–1639), alcançando o Oceano Pacífico em apenas 58 anos;\n• Os avanços de Pedro, o Grande e Catarina, a Grande em direção ao Mar Báltico, ao Mar Negro, ao Cáucaso e à Ásia Central;\n• Por que, mesmo após a dissolução da União Soviética em 1991, a Rússia permaneceu como o maior país da Terra.\n\nSe você gosta de entender geopolítica, fronteiras e história através de mapas claros e diretos, inscreva-se no Linhas de Fronteira e comente qual curiosidade geopolítica você quer ver no próximo episódio!\n\n#Russia #Geopolitica #CuriosidadesGeopoliticas #HistoriaEmMapas #LinhasDeFronteira #MapasHistoricos #Siberia #Geografia #ImperioRusso #ShortsDeHistoria\n",
+      "socialPack": null
+    },
+    {
+      "id": "conquistas_alexandre_o_grande",
+      "title": "Conquistas de Alexandre, o Grande (334–323 a.C.)",
+      "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox",
+      "duration": 102.61,
+      "hasSubtitles": true,
+      "narrationText": "Em 334 antes de Cristo, um jovem rei de apenas vinte e dois anos cruzou o Estreito de Dardanelos à frente do exército macedônio. Seu nome era Alexandre — e seu alvo era o gigantesco Império Persa. Filho de Filipe Segundo e discípulo de Aristóteles, Alexandre herdou a temida falange macedônia. Mais do que um rei grego, ele se tornaria Alexandre, o Grande — um estrategista que jamais perdeu uma batalha. A vitória no Rio Grânico abriu a Anatólia. Em Isso, Alexandre derrotou o rei persa Dario Terceiro, tomou o Levante após o cerco de Tiro e entrou no Egito em 332 antes de Cristo, onde foi aclamado libertador e fundou Alexandria. Em 331 antes de Cristo, na planície de Gaugamela, Alexandre esmagou o exército persa em desvantagem numérica. Babilônia e a capital Persépolis caíram, encerrando dois séculos de domínio aquemênida. Incansável, Alexandre marchou pela Ásia Central e atravessou as montanhas até a Índia, vencendo o rei Poro no Rio Hidaspes em 326 antes de Cristo — até seus soldados exaustos recusarem avançar mais. Em apenas onze anos, Alexandre marchou mais de dezoito mil quilômetros e ergueu um império de cinco milhões de quilômetros quadrados, ligando a Grécia ao Rio Indo. Ao morrer subitamente na Babilônia, em 323 antes de Cristo, aos trinta e dois anos, Alexandre não deixou herdeiro capaz de manter o reino unido. Seus generais dividiram o império, mas a fusão entre culturas grega e oriental inaugurou a Era Helenística — mudando para sempre a história do mundo antigo.",
+      "yearRange": "334–-323",
+      "projectFile": "projects/conquistas_alexandre_o_grande.json",
+      "projectUrl": "/studio/projects/conquistas_alexandre_o_grande.json",
+      "editorUrl": "/studio/index.html?project=projects/conquistas_alexandre_o_grande.json",
+      "mp4": {
+        "name": "conquistas_alexandre_o_grande_9x16.mp4",
+        "url": "/output/conquistas_alexandre_o_grande_9x16.mp4",
+        "sizeBytes": 53561553,
+        "sizeLabel": "51.08 MB",
+        "mtime": 1796557443
+      },
+      "thumb16x9": {
+        "name": "conquistas_alexandre_o_grande_thumb_16x9.png",
+        "url": "/output/conquistas_alexandre_o_grande_thumb_16x9.png",
+        "sizeBytes": 1402813,
+        "sizeLabel": "1.34 MB",
+        "mtime": 1796555338
+      },
+      "thumb9x16": {
+        "name": "conquistas_alexandre_o_grande_thumb_9x16.png",
+        "url": "/output/conquistas_alexandre_o_grande_thumb_9x16.png",
+        "sizeBytes": 2905868,
+        "sizeLabel": "2.77 MB",
+        "mtime": 1796555336
+      },
+      "qaSheet": {
+        "name": "qa_conquistas_alexandre_o_grande.png",
+        "url": "/output/qa_conquistas_alexandre_o_grande.png",
+        "sizeBytes": 1641581,
+        "sizeLabel": "1.57 MB",
+        "mtime": 1796556157
+      },
+      "portrait": {
+        "name": "alexandre_cutout.png",
+        "url": "/studio/assets/alexandre_cutout.png",
+        "sizeBytes": 1289177,
+        "sizeLabel": "1.23 MB",
+        "mtime": 1796554987
+      },
+      "audioMix": {
+        "name": "alexandre_mix.mp3",
+        "url": "/studio/assets/audio/alexandre_mix.mp3",
+        "sizeBytes": 2464172,
+        "sizeLabel": "2.35 MB",
+        "mtime": 1796555252
+      },
+      "descriptionFile": {
+        "name": "conquistas_alexandre_o_grande_youtube_descricao.txt",
+        "url": "/output/conquistas_alexandre_o_grande_youtube_descricao.txt",
+        "sizeBytes": 2103,
+        "sizeLabel": "2 KB",
+        "mtime": 1796555134
+      },
+      "descriptionText": "TÍTULOS SUGERIDOS:\n1. Conquistas de Alexandre, o Grande (334-323 a.C.)\n2. Como Alexandre, o Grande Conquistou da Grécia à Índia em 11 Anos\n3. As Campanhas de Alexandre, o Grande Explicadas em Mapas (334–323 a.C.)\n\n====================================================================\nDESCRIÇÃO BASE:\n====================================================================\n\nEm 334 a.C., um jovem rei macedônio de apenas 22 anos cruzou o Estreito de Dardanelos à frente de 40 mil soldados com um objetivo ambicioso: derrubar o gigantesco Império Persa. Em menos de dois minutos, acompanhe em mapas reais como Alexandre, o Grande construiu um império da Grécia ao Rio Indo sem sofrer uma única derrota em campo aberto.\n\nHerdeiro do exército reformado por Filipe II e discípulo de Aristóteles, Alexandre combinou a disciplina da falange macedônia com manobras decisivas de cavalaria pesada, enfrentando exércitos numericamente superiores de Dario III e do rei Poro.\n\nNeste episódio do Linhas de Fronteira, você acompanha no mapa cada etapa dessa campanha histórica:\n• A travessia do Helesponto em 334 a.C. e a vitória no Rio Grânico abrindo caminho pela Anatólia;\n• A derrota de Dario III em Isso, o longo cerco de Tiro e a entrada no Egito (332 a.C.), onde fundou Alexandria;\n• A batalha decisiva de Gaugamela (331 a.C.) e a queda de Babilônia e Persépolis, encerrando o Império Aquemênida;\n• A marcha pela Ásia Central até o Rio Hidaspes (326 a.C.), na Índia, onde suas tropas exaustas forçaram o retorno;\n• O desfecho após sua morte na Babilônia, em 323 a.C.: embora seus generais tenham dividido o império, a fusão das culturas grega e oriental inaugurou a Era Helenística.\n\nSe você gosta de entender guerras, impérios e geopolítica através de mapas claros e diretos, inscreva-se no Linhas de Fronteira e comente qual conflito ou líder histórico você quer ver no próximo episódio!\n\n#AlexandreOGrande #HistoriaEmMapas #GrandesGuerras #HistoriaMilitar #LinhasDeFronteira #ImperioMacedonico #EraHelenistica #MapasHistoricos #Geopolitica #HistoriaAntiga\n",
+      "socialPack": null
+    },
+    {
       "id": "guerras_napoleonicas",
       "title": "Guerras Napoleônicas — Como Napoleão Redesenhou a Europa (1803–1815)",
       "subtitle": "Mini-Documentário Editorial Completo · Estilo Vox",
@@ -376,6 +565,20 @@
   "assets": {
     "portraits": [
       {
+        "name": "alexandre_cutout.png",
+        "url": "/studio/assets/alexandre_cutout.png",
+        "sizeBytes": 1289177,
+        "sizeLabel": "1.23 MB",
+        "mtime": 1796554987
+      },
+      {
+        "name": "augusto_cutout.png",
+        "url": "/studio/assets/augusto_cutout.png",
+        "sizeBytes": 1385865,
+        "sizeLabel": "1.32 MB",
+        "mtime": 1796554989
+      },
+      {
         "name": "churchill_cutout.png",
         "url": "/studio/assets/churchill_cutout.png",
         "sizeBytes": 1548346,
@@ -404,6 +607,13 @@
         "mtime": 1796335604
       },
       {
+        "name": "ivan_terrivel_cutout.png",
+        "url": "/studio/assets/ivan_terrivel_cutout.png",
+        "sizeBytes": 1785755,
+        "sizeLabel": "1.70 MB",
+        "mtime": 1796555077
+      },
+      {
         "name": "napoleon_cutout.png",
         "url": "/studio/assets/napoleon_cutout.png",
         "sizeBytes": 1583047,
@@ -412,6 +622,13 @@
       }
     ],
     "maps": [
+      {
+        "name": "maps_alexandre.js",
+        "url": "/studio/maps_alexandre.js",
+        "sizeBytes": 220423,
+        "sizeLabel": "215 KB",
+        "mtime": 1796554929
+      },
       {
         "name": "maps_eurasia.js",
         "url": "/studio/maps_eurasia.js",
@@ -425,6 +642,20 @@
         "sizeBytes": 184303,
         "sizeLabel": "180 KB",
         "mtime": 1796335579
+      },
+      {
+        "name": "maps_mediterraneo.js",
+        "url": "/studio/maps_mediterraneo.js",
+        "sizeBytes": 199513,
+        "sizeLabel": "195 KB",
+        "mtime": 1796554933
+      },
+      {
+        "name": "maps_russia_eurasia.js",
+        "url": "/studio/maps_russia_eurasia.js",
+        "sizeBytes": 512448,
+        "sizeLabel": "500 KB",
+        "mtime": 1796554931
       },
       {
         "name": "maps_ww1_europe.js",
@@ -454,19 +685,19 @@
         "date": "06/12/2026",
         "playlist": "Grandes Guerras",
         "topic": "Conquistas de Alexandre, o Grande",
-        "status": "PENDENTE"
+        "status": "PRODUZIDO"
       },
       {
         "date": "06/12/2026",
         "playlist": "Curiosidades Geopolíticas",
         "topic": "Por que a Rússia é tão grande?",
-        "status": "PENDENTE"
+        "status": "PRODUZIDO"
       },
       {
         "date": "06/12/2026",
         "playlist": "Impérios e Civilizações",
         "topic": "Império Romano",
-        "status": "PENDENTE"
+        "status": "PRODUZIDO"
       },
       {
         "date": "07/12/2026",

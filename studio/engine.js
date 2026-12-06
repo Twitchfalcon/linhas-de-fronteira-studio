@@ -1441,7 +1441,9 @@
         const yStart = acts.act3.yearStart || 1206;
         const yEnd = acts.act3.yearEnd || 1227;
         const pYearProg = clamp(invLerp(tA3Start + 0.1, tEndCard - 0.25, time));
-        const curYear = Math.round(lerp(yStart, yEnd, pYearProg));
+        const rawCurYear = Math.round(lerp(yStart, yEnd, pYearProg));
+        const curYear = rawCurYear === 0 ? (yEnd > 0 ? 1 : -1) : rawCurYear;
+        const curYearText = curYear < 0 ? `${Math.abs(curYear)} a.C.` : String(curYear);
 
         ctx.save();
         ctx.globalAlpha = hudAlpha;
@@ -1468,9 +1470,9 @@
         ctx.fillText(mapTitle, 106, 258);
 
         ctx.fillStyle = pal.territoryRed;
-        ctx.font = '900 94px "Playfair Display", Georgia, serif';
+        ctx.font = curYear < 0 ? '900 68px "Playfair Display", Georgia, serif' : '900 94px "Playfair Display", Georgia, serif';
         ctx.textAlign = "right";
-        ctx.fillText(String(curYear), 980, 260);
+        ctx.fillText(curYearText, 980, curYear < 0 ? 252 : 260);
         ctx.restore();
 
         // Cartographic Legend (always above subtitle bar!)
