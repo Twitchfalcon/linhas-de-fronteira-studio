@@ -1150,7 +1150,7 @@
     }
   },
   "map": {
-    "dataFile": "maps_ww1_europe.js",
+    "dataFile": "maps_world.js",
     "projection": {
       "minLon": -10,
       "maxLon": 38,
@@ -1615,7 +1615,8 @@
         "appearAt": 69.2,
         "major": true
       }
-    ]
+    ],
+    "focusCountry": "Bosnia and Herz."
   },
   "sfxCues": [
     {

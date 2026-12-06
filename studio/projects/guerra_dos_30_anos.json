@@ -62,13 +62,13 @@
       },
       {
         "id": "cap6_devastacao",
-        "gapBefore": 0.50,
+        "gapBefore": 0.5,
         "rate": "-2%",
         "text": "Por três décadas, saques, fome e epidemias devastaram a Europa Central, matando cerca de oito milhões de pessoas — quase um terço da população alemã."
       },
       {
         "id": "cap7_vestfalia",
-        "gapBefore": 0.60,
+        "gapBefore": 0.6,
         "rate": "-2%",
         "text": "Exaustas, as potências assinaram a Paz de Vestfália em 1648. O tratado redesenhou a Europa e fundou o sistema moderno de Estados soberanos."
       }
@@ -175,8 +175,13 @@
     }
   },
   "map": {
-    "dataFile": "maps_europe.js",
-    "projection": { "minLon": -8, "maxLon": 30, "minLat": 38, "maxLat": 62 },
+    "dataFile": "maps_world.js",
+    "projection": {
+      "minLon": -8,
+      "maxLon": 30,
+      "minLat": 38,
+      "maxLat": 62
+    },
     "camera": {
       "startLon": 19.5,
       "startLat": 51.8,
@@ -190,66 +195,556 @@
       "endZoom": 0.86
     },
     "cameraWaypoints": [
-      { "t": 32.0, "lon": 13.5, "lat": 49.8, "zoom": 1.65 },
-      { "t": 38.5, "lon": 13.0, "lat": 52.6, "zoom": 1.15 },
-      { "t": 45.8, "lon": 8.4,  "lat": 49.2, "zoom": 1.18 },
-      { "t": 54.0, "lon": 11.2, "lat": 50.4, "zoom": 0.86 },
-      { "t": 74.0, "lon": 11.0, "lat": 50.4, "zoom": 0.84 }
+      {
+        "t": 32.0,
+        "lon": 13.5,
+        "lat": 49.8,
+        "zoom": 1.65
+      },
+      {
+        "t": 38.5,
+        "lon": 13.0,
+        "lat": 52.6,
+        "zoom": 1.15
+      },
+      {
+        "t": 45.8,
+        "lon": 8.4,
+        "lat": 49.2,
+        "zoom": 1.18
+      },
+      {
+        "t": 54.0,
+        "lon": 11.2,
+        "lat": 50.4,
+        "zoom": 0.86
+      },
+      {
+        "t": 74.0,
+        "lon": 11.0,
+        "lat": 50.4,
+        "zoom": 0.84
+      }
     ],
-    "focusPoint": { "lon": 15.2, "lat": 49.9 },
+    "focusPoint": {
+      "lon": 15.2,
+      "lat": 49.9
+    },
     "mountainBelts": [
-      { "lon": 10.5, "lat": 46.6, "rx": 180, "ry": 40, "rot": -0.08, "label": "ALPES" },
-      { "lon": 22.5, "lat": 48.2, "rx": 140, "ry": 34, "rot": 0.32, "label": "CÁRPATOS" },
-      { "lon": 2.8, "lat": 42.6, "rx": 105, "ry": 26, "rot": 0.08, "label": "PIRINEUS" }
+      {
+        "lon": 10.5,
+        "lat": 46.6,
+        "rx": 180,
+        "ry": 40,
+        "rot": -0.08,
+        "label": "ALPES"
+      },
+      {
+        "lon": 22.5,
+        "lat": 48.2,
+        "rx": 140,
+        "ry": 34,
+        "rot": 0.32,
+        "label": "CÁRPATOS"
+      },
+      {
+        "lon": 2.8,
+        "lat": 42.6,
+        "rx": 105,
+        "ry": 26,
+        "rot": 0.08,
+        "label": "PIRINEUS"
+      }
     ],
     "geoLabels": [
-      { "text": "MAR DO NORTE", "lon": 3.5, "lat": 56.2, "size": 16, "italic": true },
-      { "text": "MAR BÁLTICO", "lon": 19.2, "lat": 56.8, "size": 16, "italic": true },
-      { "text": "MAR ADRIÁTICO", "lon": 15.4, "lat": 43.3, "size": 14, "italic": true },
-      { "text": "SUÉCIA", "lon": 15.5, "lat": 59.5, "size": 19, "italic": false },
-      { "text": "FRANÇA", "lon": 2.2, "lat": 47.0, "size": 19, "italic": false },
-      { "text": "POLÔNIA", "lon": 20.5, "lat": 52.3, "size": 18, "italic": false },
-      { "text": "ÁUSTRIA", "lon": 15.0, "lat": 47.4, "size": 15, "italic": false },
-      { "text": "ITÁLIA", "lon": 11.8, "lat": 43.2, "size": 18, "italic": false },
-      { "text": "DINAMARCA", "lon": 9.4, "lat": 56.2, "size": 14, "italic": false },
-      { "text": "PAÍSES BAIXOS", "lon": 5.3, "lat": 52.4, "size": 13, "italic": false }
+      {
+        "text": "MAR DO NORTE",
+        "lon": 3.5,
+        "lat": 56.2,
+        "size": 16,
+        "italic": true
+      },
+      {
+        "text": "MAR BÁLTICO",
+        "lon": 19.2,
+        "lat": 56.8,
+        "size": 16,
+        "italic": true
+      },
+      {
+        "text": "MAR ADRIÁTICO",
+        "lon": 15.4,
+        "lat": 43.3,
+        "size": 14,
+        "italic": true
+      },
+      {
+        "text": "SUÉCIA",
+        "lon": 15.5,
+        "lat": 59.5,
+        "size": 19,
+        "italic": false
+      },
+      {
+        "text": "FRANÇA",
+        "lon": 2.2,
+        "lat": 47.0,
+        "size": 19,
+        "italic": false
+      },
+      {
+        "text": "POLÔNIA",
+        "lon": 20.5,
+        "lat": 52.3,
+        "size": 18,
+        "italic": false
+      },
+      {
+        "text": "ÁUSTRIA",
+        "lon": 15.0,
+        "lat": 47.4,
+        "size": 15,
+        "italic": false
+      },
+      {
+        "text": "ITÁLIA",
+        "lon": 11.8,
+        "lat": 43.2,
+        "size": 18,
+        "italic": false
+      },
+      {
+        "text": "DINAMARCA",
+        "lon": 9.4,
+        "lat": 56.2,
+        "size": 14,
+        "italic": false
+      },
+      {
+        "text": "PAÍSES BAIXOS",
+        "lon": 5.3,
+        "lat": 52.4,
+        "size": 13,
+        "italic": false
+      }
     ],
-    "homelandPolygon": [[12.1,50.3],[14.4,51.0],[16.8,50.4],[18.8,49.5],[17.0,48.7],[14.3,48.6],[12.3,49.5]],
+    "homelandPolygon": [
+      [
+        12.1,
+        50.3
+      ],
+      [
+        14.4,
+        51.0
+      ],
+      [
+        16.8,
+        50.4
+      ],
+      [
+        18.8,
+        49.5
+      ],
+      [
+        17.0,
+        48.7
+      ],
+      [
+        14.3,
+        48.6
+      ],
+      [
+        12.3,
+        49.5
+      ]
+    ],
     "territories": [
-      { "id": "boemia_1618", "label": "Boêmia", "year": "1618–20", "start": 32.2, "end": 34.0, "useRealFocus": true, "polygon": [[12.1,50.3],[14.4,51.0],[16.8,50.4],[18.8,49.5],[17.0,48.7],[14.3,48.6],[12.3,49.5]] },
-      { "id": "palatinado_renania", "label": "Palatinado & Reno", "year": "1620–23", "start": 34.6, "end": 37.0, "polygon": [[6.4,50.7],[8.8,50.9],[10.4,50.0],[9.8,48.8],[7.6,48.6],[6.2,49.6]] },
-      { "id": "norte_sacro_imperio", "label": "Norte do Império", "year": "1625–31", "start": 39.0, "end": 42.2, "polygon": [[8.6,53.6],[12.2,54.3],[15.8,53.8],[15.4,51.2],[11.8,50.8],[8.8,51.4]] },
-      { "id": "baviera_sul", "label": "Baviera & Suábia", "year": "1632–35", "start": 42.5, "end": 45.2, "polygon": [[9.2,50.2],[12.4,50.0],[13.5,48.6],[12.6,47.6],[9.6,47.7],[8.4,48.8]] },
-      { "id": "alsacia_lorena", "label": "Alsácia & Lorena", "year": "1635–48", "start": 46.8, "end": 49.8, "polygon": [[5.0,49.8],[7.5,49.7],[8.1,47.8],[6.2,47.5],[4.8,48.6]] }
+      {
+        "id": "boemia_1618",
+        "label": "Boêmia",
+        "year": "1618–20",
+        "start": 32.2,
+        "end": 34.0,
+        "useRealFocus": true,
+        "polygon": [
+          [
+            12.1,
+            50.3
+          ],
+          [
+            14.4,
+            51.0
+          ],
+          [
+            16.8,
+            50.4
+          ],
+          [
+            18.8,
+            49.5
+          ],
+          [
+            17.0,
+            48.7
+          ],
+          [
+            14.3,
+            48.6
+          ],
+          [
+            12.3,
+            49.5
+          ]
+        ]
+      },
+      {
+        "id": "palatinado_renania",
+        "label": "Palatinado & Reno",
+        "year": "1620–23",
+        "start": 34.6,
+        "end": 37.0,
+        "polygon": [
+          [
+            6.4,
+            50.7
+          ],
+          [
+            8.8,
+            50.9
+          ],
+          [
+            10.4,
+            50.0
+          ],
+          [
+            9.8,
+            48.8
+          ],
+          [
+            7.6,
+            48.6
+          ],
+          [
+            6.2,
+            49.6
+          ]
+        ]
+      },
+      {
+        "id": "norte_sacro_imperio",
+        "label": "Norte do Império",
+        "year": "1625–31",
+        "start": 39.0,
+        "end": 42.2,
+        "polygon": [
+          [
+            8.6,
+            53.6
+          ],
+          [
+            12.2,
+            54.3
+          ],
+          [
+            15.8,
+            53.8
+          ],
+          [
+            15.4,
+            51.2
+          ],
+          [
+            11.8,
+            50.8
+          ],
+          [
+            8.8,
+            51.4
+          ]
+        ]
+      },
+      {
+        "id": "baviera_sul",
+        "label": "Baviera & Suábia",
+        "year": "1632–35",
+        "start": 42.5,
+        "end": 45.2,
+        "polygon": [
+          [
+            9.2,
+            50.2
+          ],
+          [
+            12.4,
+            50.0
+          ],
+          [
+            13.5,
+            48.6
+          ],
+          [
+            12.6,
+            47.6
+          ],
+          [
+            9.6,
+            47.7
+          ],
+          [
+            8.4,
+            48.8
+          ]
+        ]
+      },
+      {
+        "id": "alsacia_lorena",
+        "label": "Alsácia & Lorena",
+        "year": "1635–48",
+        "start": 46.8,
+        "end": 49.8,
+        "polygon": [
+          [
+            5.0,
+            49.8
+          ],
+          [
+            7.5,
+            49.7
+          ],
+          [
+            8.1,
+            47.8
+          ],
+          [
+            6.2,
+            47.5
+          ],
+          [
+            4.8,
+            48.6
+          ]
+        ]
+      }
     ],
     "routes": [
-      { "id": "rota_imperial", "label": "Ofensiva Imperial (Viena → Praga → Reno)", "style": "solid", "start": 32.5, "end": 37.2, "points": [[16.3,48.2],[14.4,50.1],[11.6,49.8],[8.5,49.7]] },
-      { "id": "rota_sueca", "label": "Invasão Sueca (Gustavo Adolfo · 1630–32)", "style": "solid", "start": 38.6, "end": 44.2, "points": [[16.2,58.6],[14.0,54.2],[12.4,51.4],[11.4,49.4],[11.5,48.2]] },
-      { "id": "rota_francesa", "label": "Intervenção Francesa (1635–48)", "style": "solid", "start": 46.0, "end": 50.8, "points": [[2.4,48.8],[5.8,48.9],[8.2,48.7],[10.4,48.4]] },
-      { "id": "caminho_espanhol", "label": "Caminho Espanhol (Milão → Flandres)", "style": "dashed", "start": 48.2, "end": 52.5, "points": [[9.2,45.5],[7.2,46.8],[6.5,48.8],[5.6,50.4],[4.4,51.1]] }
+      {
+        "id": "rota_imperial",
+        "label": "Ofensiva Imperial (Viena → Praga → Reno)",
+        "style": "solid",
+        "start": 32.5,
+        "end": 37.2,
+        "points": [
+          [
+            16.3,
+            48.2
+          ],
+          [
+            14.4,
+            50.1
+          ],
+          [
+            11.6,
+            49.8
+          ],
+          [
+            8.5,
+            49.7
+          ]
+        ]
+      },
+      {
+        "id": "rota_sueca",
+        "label": "Invasão Sueca (Gustavo Adolfo · 1630–32)",
+        "style": "solid",
+        "start": 38.6,
+        "end": 44.2,
+        "points": [
+          [
+            16.2,
+            58.6
+          ],
+          [
+            14.0,
+            54.2
+          ],
+          [
+            12.4,
+            51.4
+          ],
+          [
+            11.4,
+            49.4
+          ],
+          [
+            11.5,
+            48.2
+          ]
+        ]
+      },
+      {
+        "id": "rota_francesa",
+        "label": "Intervenção Francesa (1635–48)",
+        "style": "solid",
+        "start": 46.0,
+        "end": 50.8,
+        "points": [
+          [
+            2.4,
+            48.8
+          ],
+          [
+            5.8,
+            48.9
+          ],
+          [
+            8.2,
+            48.7
+          ],
+          [
+            10.4,
+            48.4
+          ]
+        ]
+      },
+      {
+        "id": "caminho_espanhol",
+        "label": "Caminho Espanhol (Milão → Flandres)",
+        "style": "dashed",
+        "start": 48.2,
+        "end": 52.5,
+        "points": [
+          [
+            9.2,
+            45.5
+          ],
+          [
+            7.2,
+            46.8
+          ],
+          [
+            6.5,
+            48.8
+          ],
+          [
+            5.6,
+            50.4
+          ],
+          [
+            4.4,
+            51.1
+          ]
+        ]
+      }
     ],
     "cities": [
-      { "name": "PRAGA", "lon": 14.4, "lat": 50.1, "appearAt": 2.2, "major": true },
-      { "name": "VIENA", "lon": 16.37, "lat": 48.2, "appearAt": 32.4, "major": false },
-      { "name": "MUNIQUE", "lon": 11.58, "lat": 48.14, "appearAt": 43.0, "major": false },
-      { "name": "PARIS", "lon": 2.35, "lat": 48.85, "appearAt": 45.8, "major": false },
-      { "name": "MÜNSTER", "lon": 7.62, "lat": 51.96, "appearAt": 62.0, "major": true }
-    ]
+      {
+        "name": "PRAGA",
+        "lon": 14.4,
+        "lat": 50.1,
+        "appearAt": 2.2,
+        "major": true
+      },
+      {
+        "name": "VIENA",
+        "lon": 16.37,
+        "lat": 48.2,
+        "appearAt": 32.4,
+        "major": false
+      },
+      {
+        "name": "MUNIQUE",
+        "lon": 11.58,
+        "lat": 48.14,
+        "appearAt": 43.0,
+        "major": false
+      },
+      {
+        "name": "PARIS",
+        "lon": 2.35,
+        "lat": 48.85,
+        "appearAt": 45.8,
+        "major": false
+      },
+      {
+        "name": "MÜNSTER",
+        "lon": 7.62,
+        "lat": 51.96,
+        "appearAt": 62.0,
+        "major": true
+      }
+    ],
+    "focusCountry": "Czechia"
   },
   "sfxCues": [
-    { "time": 0.15, "type": "camera_whoosh", "gain": 0.56 },
-    { "time": 1.05, "type": "pen_scratch", "gain": 0.50 },
-    { "time": 1.55, "type": "stamp_tick", "gain": 0.56 },
-    { "time": 10.2, "type": "paper_slide", "gain": 0.58 },
-    { "time": 16.5, "type": "paper_slide", "gain": 0.72 },
-    { "time": 27.18, "type": "paper_slide", "gain": 0.56 },
-    { "time": 27.8, "type": "highlighter_swipe", "gain": 0.78 },
-    { "time": 31.1, "type": "camera_whoosh", "gain": 0.64 },
-    { "time": 32.5, "type": "pen_scratch", "gain": 0.48 },
-    { "time": 38.6, "type": "pen_scratch", "gain": 0.50 },
-    { "time": 46.0, "type": "pen_scratch", "gain": 0.48 },
-    { "time": 54.0, "type": "stamp_tick", "gain": 0.64 },
-    { "time": 67.45, "type": "paper_slide", "gain": 0.72 },
-    { "time": 68.0, "type": "highlighter_swipe", "gain": 0.58 }
+    {
+      "time": 0.15,
+      "type": "camera_whoosh",
+      "gain": 0.56
+    },
+    {
+      "time": 1.05,
+      "type": "pen_scratch",
+      "gain": 0.5
+    },
+    {
+      "time": 1.55,
+      "type": "stamp_tick",
+      "gain": 0.56
+    },
+    {
+      "time": 10.2,
+      "type": "paper_slide",
+      "gain": 0.58
+    },
+    {
+      "time": 16.5,
+      "type": "paper_slide",
+      "gain": 0.72
+    },
+    {
+      "time": 27.18,
+      "type": "paper_slide",
+      "gain": 0.56
+    },
+    {
+      "time": 27.8,
+      "type": "highlighter_swipe",
+      "gain": 0.78
+    },
+    {
+      "time": 31.1,
+      "type": "camera_whoosh",
+      "gain": 0.64
+    },
+    {
+      "time": 32.5,
+      "type": "pen_scratch",
+      "gain": 0.48
+    },
+    {
+      "time": 38.6,
+      "type": "pen_scratch",
+      "gain": 0.5
+    },
+    {
+      "time": 46.0,
+      "type": "pen_scratch",
+      "gain": 0.48
+    },
+    {
+      "time": 54.0,
+      "type": "stamp_tick",
+      "gain": 0.64
+    },
+    {
+      "time": 67.45,
+      "type": "paper_slide",
+      "gain": 0.72
+    },
+    {
+      "time": 68.0,
+      "type": "highlighter_swipe",
+      "gain": 0.58
+    }
   ]
 }

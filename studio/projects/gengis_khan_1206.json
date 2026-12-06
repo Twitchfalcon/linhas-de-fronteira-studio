@@ -586,7 +586,9 @@
         "appearAt": 11.25,
         "major": false
       }
-    ]
+    ],
+    "focusCountry": "Mongolia",
+    "dataFile": "maps_world.js"
   },
   "sfxCues": [
     {

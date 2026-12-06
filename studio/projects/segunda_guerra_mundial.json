@@ -1331,7 +1331,7 @@
     }
   },
   "map": {
-    "dataFile": "maps_ww1_europe.js",
+    "dataFile": "maps_world.js",
     "focusCountry": "Poland",
     "projection": {
       "minLon": -10,

@@ -1400,7 +1400,7 @@
     }
   },
   "map": {
-    "dataFile": "maps_mediterraneo.js",
+    "dataFile": "maps_world.js",
     "focusCountry": "Italy",
     "projection": {
       "minLon": -10,

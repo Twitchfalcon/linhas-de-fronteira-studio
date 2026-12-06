@@ -15,6 +15,8 @@
 
   const MAP_W = 2000;
   let MAP_H = 1400;
+  const MAP_PAD_X = 1200;
+  const MAP_PAD_Y = 1000;
   let PROJ = {
     minLon: 24,
     maxLon: 146,
@@ -204,23 +206,28 @@
 
   function buildBaseMapCanvas(project) {
     const palette = project.palette;
+    const totalW = MAP_W + MAP_PAD_X * 2;
+    const totalH = MAP_H + MAP_PAD_Y * 2;
     const c = document.createElement("canvas");
-    c.width = MAP_W;
-    c.height = MAP_H;
+    c.width = totalW;
+    c.height = totalH;
     const ctx = c.getContext("2d");
 
     ctx.fillStyle = palette.ocean || "#E3DAC4";
-    ctx.fillRect(0, 0, MAP_W, MAP_H);
+    ctx.fillRect(0, 0, totalW, totalH);
 
-    // Subtle ocean horizontal engraving lines
+    // Subtle ocean horizontal engraving lines across full overscan area
     ctx.strokeStyle = "rgba(138, 126, 102, 0.09)";
     ctx.lineWidth = 1;
-    for (let y = 0; y < MAP_H; y += 7) {
+    for (let y = 0; y < totalH; y += 7) {
       ctx.beginPath();
       ctx.moveTo(0, y);
-      ctx.lineTo(MAP_W, y);
+      ctx.lineTo(totalW, y);
       ctx.stroke();
     }
+
+    ctx.save();
+    ctx.translate(MAP_PAD_X, MAP_PAD_Y);
 
     const mapData = window.VOX_MAP_DATA;
     if (mapData && mapData.countries) {
@@ -340,33 +347,41 @@
       ctx.setLineDash([]);
     }
 
-    // Dynamic graticule step (5° for regional Europe, 10° for continental Asia)
+    // Dynamic graticule step (5° regional, 10° continental, 20° world) extending into overscan
     const lonRange = PROJ.maxLon - PROJ.minLon;
-    const stepDeg = lonRange <= 65 ? 5 : 10;
-    const lonStart = Math.ceil(PROJ.minLon / stepDeg) * stepDeg;
-    const latStart = Math.ceil(PROJ.minLat / stepDeg) * stepDeg;
+    const latRange = PROJ.maxLat - PROJ.minLat;
+    const stepDeg = lonRange <= 65 ? 5 : lonRange <= 165 ? 10 : 20;
+    const padLonDeg = (MAP_PAD_X / MAP_W) * lonRange;
+    const padLatDeg = (MAP_PAD_Y / MAP_H) * latRange;
+    const extMinLon = Math.max(-180, PROJ.minLon - padLonDeg);
+    const extMaxLon = Math.min(180, PROJ.maxLon + padLonDeg);
+    const extMinLat = Math.max(-80, PROJ.minLat - padLatDeg);
+    const extMaxLat = Math.min(85, PROJ.maxLat + padLatDeg);
+    const lonStart = Math.ceil(extMinLon / stepDeg) * stepDeg;
+    const latStart = Math.ceil(extMinLat / stepDeg) * stepDeg;
 
     ctx.strokeStyle = "rgba(145, 134, 112, 0.28)";
     ctx.lineWidth = 1;
     ctx.font = '500 15px "JetBrains Mono", monospace';
     ctx.fillStyle = "rgba(102, 92, 74, 0.56)";
-    for (let lon = lonStart; lon <= PROJ.maxLon; lon += stepDeg) {
+    for (let lon = lonStart; lon <= extMaxLon; lon += stepDeg) {
       const [x] = lonLatToMap(lon, (PROJ.minLat + PROJ.maxLat) * 0.5);
       ctx.beginPath();
-      ctx.moveTo(x, 0);
-      ctx.lineTo(x, MAP_H);
+      ctx.moveTo(x, -MAP_PAD_Y);
+      ctx.lineTo(x, MAP_H + MAP_PAD_Y);
       ctx.stroke();
       const lbl = lon === 0 ? "0°" : lon > 0 ? `${lon}°E` : `${Math.abs(lon)}°W`;
       ctx.fillText(lbl, x + 6, MAP_H - 28);
       ctx.fillText(lbl, x + 6, 36);
     }
-    for (let lat = latStart; lat <= PROJ.maxLat; lat += stepDeg) {
+    for (let lat = latStart; lat <= extMaxLat; lat += stepDeg) {
       const [, y] = lonLatToMap((PROJ.minLon + PROJ.maxLon) * 0.5, lat);
       ctx.beginPath();
-      ctx.moveTo(0, y);
-      ctx.lineTo(MAP_W, y);
+      ctx.moveTo(-MAP_PAD_X, y);
+      ctx.lineTo(MAP_W + MAP_PAD_X, y);
       ctx.stroke();
-      ctx.fillText(`${lat}°N`, 20, y - 6);
+      const latLbl = lat === 0 ? "0°" : lat > 0 ? `${lat}°N` : `${Math.abs(lat)}°S`;
+      ctx.fillText(latLbl, 20, y - 6);
     }
 
     // Geographic labels (customizable per project)
@@ -394,13 +409,14 @@
       ctx.restore();
     }
 
-    // Baked map grain
+    // Baked map grain across full overscan area
     const rng = mulberry32(9901);
-    for (let i = 0; i < 6500; i++) {
+    for (let i = 0; i < 11000; i++) {
       ctx.fillStyle = `rgba(85, 72, 52, ${0.02 + rng() * 0.03})`;
-      ctx.fillRect(rng() * MAP_W, rng() * MAP_H, 2, 2);
+      ctx.fillRect(-MAP_PAD_X + rng() * totalW, -MAP_PAD_Y + rng() * totalH, 2, 2);
     }
 
+    ctx.restore();
     return c;
   }
 
@@ -953,7 +969,7 @@
     ctx.scale(cam.zoom, cam.zoom);
     ctx.translate(-camMapX, -camMapY);
 
-    ctx.drawImage(BASE_MAP_CANVAS, 0, 0);
+    ctx.drawImage(BASE_MAP_CANVAS, -MAP_PAD_X, -MAP_PAD_Y);
 
     // --- ACT 1 MAP LAYER: Highlight focus region contour ---
     const focusRings = getFocusRings();

@@ -1480,7 +1480,7 @@
     }
   },
   "map": {
-    "dataFile": "maps_alexandre.js",
+    "dataFile": "maps_world.js",
     "focusCountry": "Greece",
     "projection": {
       "minLon": 17,

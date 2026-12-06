@@ -1365,7 +1365,7 @@
     }
   },
   "map": {
-    "dataFile": "maps_russia_eurasia.js",
+    "dataFile": "maps_world.js",
     "focusCountry": "Russia",
     "projection": {
       "minLon": 18,

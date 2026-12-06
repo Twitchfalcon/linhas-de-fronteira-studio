@@ -1670,7 +1670,7 @@
     }
   },
   "map": {
-    "dataFile": "maps_eurasia.js",
+    "dataFile": "maps_world.js",
     "focusCountry": "Mongolia",
     "projection": {
       "minLon": 26,
